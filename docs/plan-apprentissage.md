@@ -26,11 +26,11 @@
 
 <span style="color:#388bfd">🎯 Avoir tous les outils prêts avant de coder.</span>
 
-- [ ] Docker Desktop (pas encore installé sur le PC)
-- [ ] VS Code + extensions : ESLint, Prettier, Prisma, Claude Code
-- [ ] Compte GitHub : créer le dépôt `jobflow` (public, pour le portfolio)
+- [x] Docker Desktop (testé avec `hello-world`)
+- [x] VS Code + extensions : ESLint, Prettier, Prisma, Claude Code
+- [x] Compte GitHub : créer le dépôt `jobflow` (public, pour le portfolio)
 - [ ] Jira et Confluence Free (atlassian.com, gratuit jusqu'à 10 utilisateurs)
-- [ ] Node.js 24 ✅ et pnpm ✅ déjà installés
+- [x] Node.js 24 ✅ et pnpm ✅ déjà installés
 
 ---
 
