@@ -29,7 +29,7 @@
 - [x] Docker Desktop (testé avec `hello-world`)
 - [x] VS Code + extensions : ESLint, Prettier, Prisma, Claude Code
 - [x] Compte GitHub : créer le dépôt `jobflow` (public, pour le portfolio)
-- [ ] Jira et Confluence Free (atlassian.com, gratuit jusqu'à 10 utilisateurs)
+- [x] Jira et Confluence Free (atlassian.com, gratuit jusqu'à 10 utilisateurs)
 - [x] Node.js 24 ✅ et pnpm ✅ déjà installés
 
 ---
