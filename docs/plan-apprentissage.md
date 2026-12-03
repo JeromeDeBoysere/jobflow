@@ -41,9 +41,9 @@
 | Bloc (≤ 15 min à 1 h) | Contenu |
 |---|---|
 | - [ ] Atlassian University | Parcours gratuits « Jira Fundamentals » et « Confluence Fundamentals » |
-| - [ ] ✋ Jira | Projet « JobFlow » en Scrum : epics, user stories, tableau kanban |
+| - [x] ✋ Jira | Projet « JobFlow » en Scrum : epics, user stories, tableau kanban |
 | - [ ] ✋ Jira | Écrire 10 user stories (« En tant que…, je veux…, afin de… ») |
-| - [ ] ✋ Jira | 3 requêtes JQL (ex. tickets « En cours » de priorité haute) |
+| - [x] ✋ Jira | 3 requêtes JQL (ex. tickets « En cours » de priorité haute) |
 | - [ ] ✋ Confluence | Page « Architecture » + page « Décisions » |
 | - [ ] ✋ Conception | Dessiner le modèle de données (tables, relations) sur papier |
 | - [ ] ✋ SQL | Écrire le `CREATE TABLE` de chaque table à la main |
