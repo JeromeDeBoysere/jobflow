@@ -16,6 +16,18 @@
 | 8. Pull request + revue de code | 🤖 Claude Code (`/code-review`) |
 | 9. Corrections et fusion (merge) | ✋ Moi |
 
+## Apprendre une notion ✋
+
+| Étape | Quoi |
+|---|---|
+| 1. Comprendre | L'IA explique avec un exemple, avant toute question |
+| 2. Essayer seul | Un premier essai, sans corrigé |
+| 3. Se débloquer | Indices de plus en plus précis ; le code seulement sur demande explicite |
+| 4. Refaire | Un autre jour, de mémoire |
+| ✅ Acquis | Deux réussites à deux jours différents |
+
+<span style="color:#f85149">❌ Lire un corrigé puis le recopier aussitôt ne compte pas.</span>
+
 ## Bonnes pratiques 2026-2027
 
 - **CLAUDE.md** à jour : règles du projet, stack, commandes.

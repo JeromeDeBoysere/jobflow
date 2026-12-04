@@ -4,6 +4,9 @@
 - Jérôme, développeur front-end (10+ ans), apprend le **full stack JavaScript/TypeScript** de décembre 2026 à janvier 2027.
 - JobFlow : suivi de candidatures (kanban, relances, notes) avec extraction IA d'offres d'emploi.
 - **But premier : APPRENDRE.** Le code doit pouvoir être expliqué et réécrit par Jérôme en entretien.
+- **Échéances** : version 0.1 démontrable au 2026-12-31, version 1.0 au 2027-01-31.
+- **Acquis à réutiliser** : front-end ; SQL (requêtes, jointures) ; notions de Python et de POO. **À consolider** : création de tables, `GROUP BY`, modélisation, Git, API, tests.
+- **Pédagogie** : expliquer avec un exemple avant de questionner ; une action à la fois ; pas de mini-tests.
 
 ## Règles non négociables (mode apprentissage)
 1. **Ne jamais écrire à la place de Jérôme** ce qui est marqué « ✋ Je code moi-même » dans `docs/plan-apprentissage.md`. Pour ces parties : expliquer, poser des questions, donner un indice, relire. Pas de solution complète, sauf s'il la demande explicitement après avoir essayé.
@@ -18,7 +21,7 @@
 Next.js (App Router) + TypeScript · Express + TypeScript + Zod · PostgreSQL + Prisma · Better Auth · Jest + Supertest (back) · Vitest (front) · Playwright · Docker Compose · GitHub Actions · Render · Jira + Confluence.
 
 ## Organisation
-- `apps/web` (Next.js) et `apps/api` (Express) : à créer par Jérôme (semaines 3 et 5).
+- `apps/web` (Next.js) et `apps/api` (Express) : à créer par Jérôme (semaines 2 et 3).
 - Workflow : ticket Jira → branche → commits (Conventional Commits) → pull request → revue IA → validation par Jérôme.
 
 ## Agents

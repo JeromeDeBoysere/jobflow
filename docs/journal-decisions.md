@@ -10,5 +10,7 @@
 | 2026-12-03 | Better Auth plutôt qu'un système maison | Sécurité ; apprendre sessions et cookies sans réinventer |
 | 2026-12-03 | Jest + Supertest (back), Vitest (front), Playwright (E2E) | Couvrir les mots-clés des offres en pratique réelle |
 | 2026-12-03 | Projet « JobFlow » (suivi de candidatures) | Usage réel au quotidien ; compris en 5 secondes par un recruteur |
+| 2026-12-04 | Priorité au full stack JS/TS ; version 0.1 démontrable au 31 décembre, version 1.0 au 31 janvier | Enrichir le CV rapidement ; s'appuyer sur l'expérience front-end |
+| 2026-12-04 | Plan réorganisé : API et première page avant l'authentification, le déploiement et l'IA | Montrer tôt une application qui fonctionne de bout en bout |
 
 Débat ChatGPT / Gemini / Claude du 3 décembre 2026 à l'origine de ces choix.

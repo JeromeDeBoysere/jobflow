@@ -1,181 +1,166 @@
 # Plan d'apprentissage — décembre 2026 à janvier 2027
 
-**Légende** : <span style="color:#388bfd">🎯 idée</span> · <span style="color:#a371f7">👉 je veux…</span> · <span style="color:#2ea043">✅ correct</span> · <span style="color:#f85149">❌ faux</span> · <span style="color:#e3893b">⚠️ piège</span> · <span style="color:#d29922">💡 pourquoi</span> · 🧠 mini-test · ✋ je code moi-même · 🤖 l'IA peut aider
+**Légende** : <span style="color:#388bfd">🎯 idée</span> · <span style="color:#a371f7">👉 je veux…</span> · <span style="color:#2ea043">✅ correct</span> · <span style="color:#f85149">❌ faux</span> · <span style="color:#e3893b">⚠️ piège</span> · <span style="color:#d29922">💡 pourquoi</span> · ✋ je code moi-même · 🤖 l'IA peut aider · 📚 rattrapage
 
-<span style="color:#388bfd">🎯 **Le but** : fin janvier, savoir construire, tester, déployer **et expliquer** une application full stack, avec l'IA comme assistante.</span>
+<span style="color:#388bfd">🎯 **Deux échéances** : au **31 décembre**, une version qui fonctionne et qui se montre ; au **31 janvier**, une application complète, en ligne.</span>
 
 <span style="color:#d29922">💡 **La règle des 70/20/10** : 70 % du temps à coder et déboguer soi-même, 20 % avec l'IA, 10 % de documentation.</span>
 
-| Semaine | Dates | Thème |
-|---|---|---|
-| 0 | 4 – 6 déc. | Installation des outils |
-| 1 | 7 – 13 déc. | Jira, Confluence, cahier des charges, modèle de données |
-| 2 | 14 – 20 déc. | SQL, PostgreSQL, Prisma |
-| 3 | 21 – 27 déc. | API Express + TypeScript, premiers tests Jest |
-| 4 | 28 déc. – 3 janv. | Authentification, autorisations, tests d'API |
-| 5 | 4 – 10 janv. | Front-end Next.js, tests Vitest |
-| 6 | 11 – 17 janv. | Docker, GitHub Actions, déploiement, Playwright |
-| 7 | 18 – 24 janv. | Fonctionnalité IA (extraction d'offres) |
-| 8 | 25 – 31 janv. | Finitions, démo, entretien, CV |
+| Semaine | Dates | Thème | Échéance |
+|---|---|---|---|
+| 0 | 3 – 4 déc. | Installation des outils ✅ | |
+| 1 | 4 – 13 déc. | Conception, SQL, bases de TypeScript | |
+| 2 | 14 – 20 déc. | PostgreSQL, Prisma, API Express | |
+| 3 | 21 – 27 déc. | API testée, première page Next.js | |
+| 4 | 28 – 31 déc. | Docker, CI, README, CV | 🏁 **version 0.1** |
+| 5 | 4 – 10 janv. | Authentification et autorisations | |
+| 6 | 11 – 17 janv. | Interface complète, Vitest | |
+| 7 | 18 – 24 janv. | Déploiement, Playwright | |
+| 8 | 25 – 31 janv. | Fonctionnalité IA, entraînement | 🏁 **version 1.0** |
 
-<span style="color:#e3893b">⚠️ Fêtes de fin d'année : les semaines 3 et 4 peuvent être allégées. Mieux vaut décaler d'une semaine que bâcler.</span>
+<span style="color:#e3893b">⚠️ Rythme supposé : environ 30 à 35 h par semaine, moins pendant les fêtes. À ajuster dès la fin de la semaine 1.</span>
+
+<span style="color:#e3893b">⚠️ **En cas de retard, retirer dans cet ordre** : GitHub Actions, puis Docker Compose, puis le style de la page. Jamais la compréhension de l'API.</span>
 
 ---
 
-## Semaine 0 — Installation (4 – 6 déc.)
-
-<span style="color:#388bfd">🎯 Avoir tous les outils prêts avant de coder.</span>
+## Semaine 0 — Installation ✅
 
 - [x] Docker Desktop (testé avec `hello-world`)
 - [x] VS Code + extensions : ESLint, Prettier, Prisma, Claude Code
-- [x] Compte GitHub : créer le dépôt `jobflow` (public, pour le portfolio)
-- [x] Jira et Confluence Free (atlassian.com, gratuit jusqu'à 10 utilisateurs)
-- [x] Node.js 24 ✅ et pnpm ✅ déjà installés
+- [x] Compte GitHub : dépôt `jobflow` (public, pour le portfolio)
+- [x] Jira et Confluence Free
+- [x] Node.js 24 et pnpm
 
 ---
 
-## Semaine 1 — Organisation et conception (7 – 13 déc.)
+## Semaine 1 — Conception, SQL, TypeScript (4 – 13 déc.)
 
-<span style="color:#388bfd">🎯 Penser l'application avant de la coder, comme en entreprise.</span>
+<span style="color:#388bfd">🎯 Penser l'application et remettre à niveau les bases.</span>
 
-| Bloc (≤ 15 min à 1 h) | Contenu |
+| Bloc | Contenu |
 |---|---|
-| - [ ] Atlassian University | Parcours gratuits « Jira Fundamentals » et « Confluence Fundamentals » |
-| - [x] ✋ Jira | Projet « JobFlow » en Scrum : epics, user stories, tableau kanban |
-| - [ ] ✋ Jira | Écrire 10 user stories (« En tant que…, je veux…, afin de… ») |
-| - [x] ✋ Jira | 3 requêtes JQL (ex. tickets « En cours » de priorité haute) |
+| - [x] ✋ Jira | Projet Scrum : epics, user stories, tableau |
+| - [x] ✋ Jira | 3 requêtes JQL |
+| - [ ] ✋ Jira | 10 user stories avec « En tant que…, je veux…, afin de… » |
 | - [ ] ✋ Confluence | Page « Architecture » + page « Décisions » |
-| - [ ] ✋ Conception | Dessiner le modèle de données (tables, relations) sur papier |
-| - [ ] ✋ SQL | Écrire le `CREATE TABLE` de chaque table à la main |
+| - [ ] ✋ Conception | Modèle de données : tables, relations, cardinalités |
+| - [ ] ✋ SQL | `CREATE TABLE` de chaque table (clés, `NOT NULL`, `UNIQUE`, `ON DELETE`) |
+| - [ ] 📚 SQL | `GROUP BY` / `HAVING`, sous-requêtes : 10 requêtes dans `docs/requetes.sql` |
+| - [ ] 📚 TypeScript | Types, interfaces, unions, génériques simples, `async` / `await` |
+| - [ ] 📚 Git | Branche, pull request, résolution d'un conflit |
+| - [ ] 📚 HTTP | Méthodes, codes de réponse, JSON, REST |
 
-**Livrable** : tableau Jira rempli, pages Confluence, `docs/modele-donnees.sql`.
+**Livrable** : Jira et Confluence à jour, `docs/modele-donnees.sql`, `docs/requetes.sql`.
 
-🧠 **Mini-test** : quelle différence entre une *epic* et une *user story* ?
-<details><summary>Réponse</summary>Une epic est un grand objectif (ex. « Gérer mes candidatures »). Une user story est une petite fonctionnalité livrable qui en fait partie (ex. « Ajouter une candidature »).</details>
+<span style="color:#d29922">💡 Les parcours Atlassian University deviennent facultatifs.</span>
 
 ---
 
-## Semaine 2 — SQL, PostgreSQL, Prisma (14 – 20 déc.)
+## Semaine 2 — PostgreSQL, Prisma, API (14 – 20 déc.)
 
-<span style="color:#388bfd">🎯 Comprendre la base de données avant de laisser un ORM la cacher.</span>
+<span style="color:#388bfd">🎯 Une API qui lit et écrit dans la base.</span>
 
 | Bloc | Contenu |
 |---|---|
 | - [ ] Docker | Lancer PostgreSQL dans un conteneur (`docker run`) |
-| - [ ] ✋ SQL | 10 requêtes à la main : SELECT, WHERE, JOIN, GROUP BY, ORDER BY |
-| - [ ] ✋ Prisma | Écrire `schema.prisma` (traduction du modèle de la semaine 1) |
-| - [ ] Prisma | Migrations (`prisma migrate dev`) et script de données de test (seed) |
-| - [ ] 🤖 IA | Relire le schéma : index manquants, contraintes, noms |
+| - [ ] ✋ Prisma | `schema.prisma`, migrations, données de test (seed) |
+| - [ ] ✋ Express | `apps/api` : serveur et route `GET /health` |
+| - [ ] ✋ REST | CRUD des candidatures et des entreprises |
+| - [ ] ✋ Zod | Valider les données reçues (400 si invalide) |
+| - [ ] 🤖 IA | Relire le schéma : index, contraintes, noms |
 
-**Livrable** : base créée par migration, données de test, fichier `docs/requetes.sql`.
-
-🧠 **Mini-test** : pourquoi un `JOIN` entre `applications` et `companies` ?
-<details><summary>Réponse</summary>Pour récupérer en une seule requête chaque candidature avec le nom de son entreprise, stocké dans une autre table.</details>
+**Livrable** : API CRUD utilisable depuis un client HTTP.
 
 ---
 
-## Semaine 3 — API Express + premiers tests (21 – 27 déc.)
+## Semaine 3 — Tests et première page (21 – 27 déc.)
 
-<span style="color:#388bfd">🎯 Construire le serveur qui reçoit les demandes et parle à la base.</span>
+<span style="color:#388bfd">🎯 Prouver que l'API marche, puis la rendre visible.</span>
 
 | Bloc | Contenu |
 |---|---|
-| - [ ] ✋ Express | Créer `apps/api` : serveur, première route `GET /health` |
-| - [ ] ✋ REST | CRUD des candidatures : GET, POST, PATCH, DELETE |
-| - [ ] ✋ Zod | Valider les données reçues (400 si invalide) |
-| - [ ] ✋ Erreurs | Middleware d'erreurs (codes 400, 404, 500) |
-| - [ ] ✋ Jest | 5 tests unitaires écrits à la main (ex. calcul « à relancer ») |
-| - [ ] 🤖 IA | Proposer des cas limites ; je relis et je garde ceux qui ont du sens |
+| - [ ] ✋ Erreurs | Middleware d'erreurs (400, 404, 500) |
+| - [ ] ✋ Jest + Supertest | 5 tests écrits à la main |
+| - [ ] ✋ Next.js | `apps/web` : liste des candidatures par statut |
+| - [ ] ✋ Formulaire | Ajouter une candidature, afficher les erreurs |
+| - [ ] 🤖 IA | Style et composants répétitifs ; cas limites des tests, relus par moi |
 
-**Livrable** : API CRUD testée, accessible avec Postman.
-
-🧠 **Mini-test** : quel code HTTP renvoyer quand on crée une candidature avec succès ?
-<details><summary>Réponse</summary>201 Created.</details>
+**Livrable** : ajouter une candidature à l'écran et la voir enregistrée.
 
 ---
 
-## Semaine 4 — Authentification et tests d'API (28 déc. – 3 janv.)
+## Semaine 4 — Version 0.1 (28 – 31 déc.)
 
-<span style="color:#388bfd">🎯 Chaque utilisateur ne voit que ses propres candidatures.</span>
+<span style="color:#388bfd">🎯 Emballer, montrer, mettre le CV à jour.</span>
+
+| Bloc | Contenu |
+|---|---|
+| - [ ] ✋ Docker | `docker-compose.yml` : API + PostgreSQL |
+| - [ ] ✋ GitHub Actions | Tests lancés à chaque pull request |
+| - [ ] README | Captures d'écran, architecture, installation, choix techniques |
+| - [ ] ✋ Oral | Expliquer le trajet d'une candidature, sans IA |
+| - [ ] CV | Mettre à jour (voir l'antisèche) |
+
+---
+
+## Semaine 5 — Authentification (4 – 10 janv.)
 
 | Bloc | Contenu |
 |---|---|
 | - [ ] Better Auth | Inscription, connexion, session par cookie |
-| - [ ] ✋ Autorisation | Middleware : refuser l'accès aux candidatures d'un autre utilisateur |
-| - [ ] ✋ Supertest | 5 tests d'API (ex. 401 sans connexion, 404 si inconnu) |
-| - [ ] 💡 Comprendre | Session, cookie HttpOnly, hachage du mot de passe : savoir l'expliquer |
+| - [ ] ✋ Autorisation | Refuser l'accès aux candidatures d'un autre utilisateur |
+| - [ ] ✋ Supertest | Tests 401, 403, 404 |
+| - [ ] 💡 Comprendre | Session, cookie HttpOnly, hachage du mot de passe |
 
 <span style="color:#e3893b">⚠️ Ne jamais écrire son propre système de chiffrement des mots de passe.</span>
 
-🧠 **Mini-test** : différence entre 401 et 403 ?
-<details><summary>Réponse</summary>401 : pas connecté. 403 : connecté, mais pas autorisé à accéder à cette ressource.</details>
-
 ---
 
-## Semaine 5 — Front-end Next.js (4 – 10 janv.)
-
-<span style="color:#388bfd">🎯 L'interface qui consomme votre API Express.</span>
+## Semaine 6 — Interface complète (11 – 17 janv.)
 
 | Bloc | Contenu |
 |---|---|
-| - [ ] ✋ Next.js | Créer `apps/web` (App Router) ; pages : connexion, kanban, détail |
-| - [ ] ✋ Données | Appeler l'API Express (`fetch`), gérer chargement et erreurs |
-| - [ ] ✋ Formulaires | Ajouter / modifier une candidature, validation côté client |
-| - [ ] 🤖 IA | Composants d'interface répétitifs (shadcn/ui) |
-| - [ ] ✋ Vitest | 3 tests de composants ou de fonctions utilitaires |
+| - [ ] ✋ Next.js | Pages connexion, kanban, détail |
+| - [ ] ✋ Données | Chargement, erreurs, modification et suppression |
+| - [ ] ✋ Relances et notes | Liste « à relancer », notes, filtres |
+| - [ ] ✋ Vitest | 3 tests de composants ou de fonctions |
+| - [ ] 🤖 IA | Composants répétitifs (shadcn/ui) |
 
 <span style="color:#e3893b">⚠️ Les données passent par l'API Express, pas par les routes API de Next.js.</span>
 
-🧠 **Mini-test** : Server Component ou Client Component pour un bouton avec `onClick` ?
-<details><summary>Réponse</summary>Client Component (`"use client"`) : l'interactivité s'exécute dans le navigateur.</details>
-
 ---
 
-## Semaine 6 — Docker, CI/CD, déploiement, E2E (11 – 17 janv.)
-
-<span style="color:#388bfd">🎯 L'application tourne partout, se teste seule et est en ligne.</span>
+## Semaine 7 — Mise en ligne (18 – 24 janv.)
 
 | Bloc | Contenu |
 |---|---|
-| - [ ] ✋ Docker | `Dockerfile` de l'API + `docker-compose.yml` (API + PostgreSQL) |
-| - [ ] ✋ GitHub Actions | Pipeline : lint + tests à chaque pull request |
-| - [ ] Render | Mise en ligne de l'API, de la base et du front |
-| - [ ] ✋ Playwright | 1 parcours : connexion → ajout d'une candidature → visible dans le kanban |
-
-🧠 **Mini-test** : à quoi sert `docker-compose` ?
-<details><summary>Réponse</summary>À lancer ensemble plusieurs conteneurs (ex. API + base de données) avec une seule commande.</details>
+| - [ ] ✋ Docker | `Dockerfile` de l'API |
+| - [ ] Render | API, base et front en ligne |
+| - [ ] ✋ Playwright | 1 parcours : connexion → ajout → visible dans le kanban |
 
 ---
 
-## Semaine 7 — Fonctionnalité IA (18 – 24 janv.)
-
-<span style="color:#388bfd">🎯 Coller une offre d'emploi → l'IA extrait les compétences et les compare à mon profil.</span>
+## Semaine 8 — IA et entraînement (25 – 31 janv.)
 
 | Bloc | Contenu |
 |---|---|
-| - [ ] ✋ Prompt | Écrire le prompt et le **schéma JSON** attendu (titre, entreprise, compétences…) |
-| - [ ] Route API | `POST /job-offers/extract` : appel au LLM, réponse structurée |
-| - [ ] ✋ Validation | Vérifier la réponse avec Zod ; gérer les erreurs du LLM |
-| - [ ] ✋ Interface | Écran de **validation humaine** avant enregistrement |
-| - [ ] ✋ Tests | Tester avec un LLM simulé (mock) : pas d'appel réel dans les tests |
+| - [ ] ✋ Prompt | Prompt et schéma JSON attendu |
+| - [ ] Route API | `POST /job-offers/extract` |
+| - [ ] ✋ Validation | Vérifier la réponse avec Zod ; validation humaine à l'écran |
+| - [ ] ✋ Tests | LLM simulé : aucun appel réel dans les tests |
+| - [ ] ✋ Défi | Recoder une route CRUD de mémoire en 30 minutes |
 
 <span style="color:#e3893b">⚠️ La clé de l'API LLM va dans `.env`, jamais dans le code ni sur GitHub.</span>
 
 ---
 
-## Semaine 8 — Finitions et préparation (25 – 31 janv.)
+## Antisèche — CV (seulement ce qui peut s'expliquer)
 
-| Bloc | Contenu |
+| Quand | À ajouter |
 |---|---|
-| - [ ] README | Captures d'écran, architecture, installation, choix techniques |
-| - [ ] ✋ Entraînement | Expliquer chaque partie à voix haute, sans IA |
-| - [ ] ✋ Défi | Recoder une route CRUD complète de mémoire, en 30 minutes |
-| - [ ] CV | Ajouter les compétences réellement pratiquées (voir ci-dessous) |
-
----
-
-## Antisèche — CV fin janvier (seulement si le projet est fait)
-
-> *TypeScript, React, Next.js, Node.js, Express, REST APIs, PostgreSQL, Prisma, Jest, Vitest (basics), Playwright (basics), Docker (basics), GitHub Actions (basics), Jira, Confluence, LLM API integration*
+| Maintenant | Front-end (10 ans et plus, à mettre en tête) · préformation développeur Python (25 jours) · Python (bases) · SQL / PostgreSQL (requêtes, jointures) · programmation orientée objet et modélisation de données (notions) |
+| 31 décembre | TypeScript · Node.js · Express · API REST · Prisma · Zod · Next.js (bases) · Jest · Docker (bases) · GitHub Actions (bases) · Jira / Confluence |
+| 31 janvier | Authentification · Vitest · Playwright · déploiement · intégration d'une API LLM |
 
 <span style="color:#f85149">❌ Pas avant pratique réelle : NestJS, Angular, Kubernetes, microservices, RAG.</span>
