@@ -17,6 +17,18 @@ Application full stack de suivi de candidatures : kanban, relances, notes, et ex
 | Organisation | GitHub Issues + GitHub Projects (kanban), décisions en ADR (`docs/adr/`) |
 | IA | Claude Code avec garde-fous (hooks, worktrees, revue de PR) ; API LLM à sorties structurées (bonus janvier) |
 
+## Roadmap
+
+| | Étape | Technos clés | Statut |
+|---|---|---|---|
+| 1 | Squelette en ligne (7 – 13 déc.) | Docker Compose, PostgreSQL, Express + TS, Vitest, GitHub Actions, Render | ⏳ |
+| 2 | API et base de données (14 – 20 déc.) | Prisma, REST, Zod, OpenAPI/Swagger, Supertest | ⬜ |
+| 3 | Authentification et front (21 – 27 déc.) | Better Auth, Next.js App Router | ⬜ |
+| 4 | Kanban, E2E, finitions (28 déc. – 3 janv.) | React, Tailwind, shadcn/ui, Playwright | ⬜ |
+| + | Extraction IA des offres (4 – 10 janv.) | API LLM, sorties structurées, évaluation | ⬜ |
+
+✅ fait · ⏳ en cours · ⬜ à venir — détail compétence par compétence : [`docs/suivi-competences.md`](docs/suivi-competences.md)
+
 ## Comment j'utilise l'IA
 
 _À compléter au fil du projet, avec des exemples réels (liens vers des PR)._

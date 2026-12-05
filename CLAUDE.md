@@ -36,7 +36,8 @@ Next.js (App Router) + TypeScript · Express + TypeScript + Zod · OpenAPI (zod-
 - `relecteur-tests` : juge la qualité des tests (utilité, cas limites, faux positifs).
 
 ## Documents de référence
-- `docs/plan-apprentissage.md` : le programme semaine par semaine (avec cases à cocher).
+- `docs/plan-apprentissage.md` : le programme semaine par semaine (exercices détaillés).
+- `docs/suivi-competences.md` : checklist des compétences à cocher (miroir de l'issue « Suivi des compétences »). Mettre aussi à jour la Roadmap du README.
 - `docs/cahier-des-charges.md` : fonctionnalités et modèle de données.
 - `docs/workflow-ia.md` : qui fait quoi entre Jérôme et l'IA.
 - `docs/journal-decisions.md` : décisions datées (ne pas les rediscuter sans demande).
