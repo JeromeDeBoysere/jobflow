@@ -1,25 +1,35 @@
 # JobFlow — projet d'apprentissage full stack
 
 ## Contexte
-- Jérôme, développeur front-end (10+ ans), apprend le **full stack JavaScript/TypeScript** de décembre 2026 à janvier 2027.
+- Jérôme, développeur front-end (10+ ans), apprend le **full stack JavaScript/TypeScript** en décembre 2026 (MVP visé le 3 janvier 2027).
 - JobFlow : suivi de candidatures (kanban, relances, notes) avec extraction IA d'offres d'emploi.
 - **But premier : APPRENDRE.** Le code doit pouvoir être expliqué et réécrit par Jérôme en entretien.
 
 ## Règles non négociables (mode apprentissage)
 1. **Ne jamais écrire à la place de Jérôme** ce qui est marqué « ✋ Je code moi-même » dans `docs/plan-apprentissage.md`. Pour ces parties : expliquer, poser des questions, donner un indice, relire. Pas de solution complète, sauf s'il la demande explicitement après avoir essayé.
 2. **Expliquer avant de générer** : pour tout code proposé, dire en 2-3 lignes ce qu'il fait et pourquoi.
-3. **Tests** : les premiers tests de chaque partie sont écrits par Jérôme. L'IA peut ensuite proposer des cas limites, qu'il relit.
+3. **Tests** : acceptance-first. Jérôme écrit les critères d'acceptation puis les premiers tests, avant le code. L'IA peut proposer des cas limites **dans la conversation**, qu'il relit et ajoute lui-même. Un hook bloque toute modification des fichiers de test par l'IA : ne jamais contourner ce hook ni modifier un test pour le faire passer.
 4. **Pas de nouvelle techno** hors stack (ci-dessous) sans l'inscrire au journal des décisions.
-5. Les données passent par l'**API Express**, jamais par les routes API de Next.js.
+5. Les données passent par l'**API Express**, jamais par les routes API de Next.js. Seule exception : le proxy `rewrites` de Next (`/api/*` → API Express), sans aucune logique, pour garder le front et l'API sur la même origine (cookies).
 6. Secrets dans `.env` (jamais commité) ; migrations et sécurité validées par Jérôme.
 7. Français simple, réponses courtes et visuelles (tableaux).
 
-## Stack (décidée le 2026-12-03)
-Next.js (App Router) + TypeScript · Express + TypeScript + Zod · PostgreSQL + Prisma · Better Auth · Jest + Supertest (back) · Vitest (front) · Playwright · Docker Compose · GitHub Actions · Render · Jira + Confluence.
+## Stack (décidée le 2026-12-03, révisée le 2026-12-05)
+Next.js (App Router) + TypeScript · Express + TypeScript + Zod · OpenAPI (zod-to-openapi + Swagger UI) · PostgreSQL + Prisma · Better Auth · Vitest + Supertest (API et front), MSW (si le temps) · Playwright · Docker Compose · GitHub Actions · Render · GitHub Issues + Projects.
 
 ## Organisation
-- `apps/web` (Next.js) et `apps/api` (Express) : à créer par Jérôme (semaines 3 et 5).
-- Workflow : ticket Jira → branche → commits (Conventional Commits) → pull request → revue IA → validation par Jérôme.
+- Monorepo pnpm : `apps/api` (Express, semaine 1) et `apps/web` (Next.js, semaine 3), créés par Jérôme.
+- Workflow : issue GitHub (user story + critères d'acceptation) → branche → test d'acceptance (rouge) → code (vert) → commits (Conventional Commits) → pull request → revue IA → validation par Jérôme.
+- Sessions en parallèle : une session Claude Code par `git worktree`, une branche et une PR par session.
+
+## Garde-fous (`.claude/settings.json`)
+- `protect-tests` : bloque l'écriture par l'IA dans `*.test.*`, `*.spec.*`, `__tests__/` et `e2e/`.
+- `run-tests` : à la fin d'une tâche, lance `pnpm test` ; si un test échoue, la tâche n'est pas terminée.
+- Lecture de `.env` interdite.
+
+## Pièges connus
+- `onrender.com` est sur la Public Suffix List : deux services Render (web et api) sont des sites différents pour le navigateur. Les cookies de session passent donc par le proxy `rewrites` de Next (même origine), ou par un domaine personnel.
+- Offre gratuite Render : mise en veille, premier appel lent (le signaler dans le README).
 
 ## Agents
 - `tuteur` : explique, pose des questions, corrige sans donner la solution.
@@ -30,3 +40,4 @@ Next.js (App Router) + TypeScript · Express + TypeScript + Zod · PostgreSQL + 
 - `docs/cahier-des-charges.md` : fonctionnalités et modèle de données.
 - `docs/workflow-ia.md` : qui fait quoi entre Jérôme et l'IA.
 - `docs/journal-decisions.md` : décisions datées (ne pas les rediscuter sans demande).
+- `docs/adr/` : décisions d'architecture détaillées (ADR).
