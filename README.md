@@ -27,7 +27,7 @@ Application full stack de suivi de candidatures : kanban, relances, notes, et ex
 | 4 | Kanban, E2E, finitions (28 déc. – 3 janv.) | React, Tailwind, shadcn/ui, Playwright | ⬜ |
 | + | Extraction IA des offres (4 – 10 janv.) | API LLM, sorties structurées, évaluation | ⬜ |
 
-✅ fait · ⏳ en cours · ⬜ à venir — détail compétence par compétence : [`docs/suivi-competences.md`](docs/suivi-competences.md)
+✅ fait (mois) · ⏳ en cours · ⬜ à venir — détail daté compétence par compétence : [`docs/suivi-competences.md`](docs/suivi-competences.md)
 
 ## Comment j'utilise l'IA
 

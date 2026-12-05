@@ -31,6 +31,12 @@ Next.js (App Router) + TypeScript · Express + TypeScript + Zod · OpenAPI (zod-
 - `onrender.com` est sur la Public Suffix List : deux services Render (web et api) sont des sites différents pour le navigateur. Les cookies de session passent donc par le proxy `rewrites` de Next (même origine), ou par un domaine personnel.
 - Offre gratuite Render : mise en veille, premier appel lent (le signaler dans le README).
 
+## Suivi des compétences (tenu par Claude)
+- Quand une PR est **fusionnée**, Claude coche les compétences qu'elle met en œuvre, dans `docs/suivi-competences.md` **et** dans l'issue #2, au format : `- [x] Compétence — AAAA-MM-JJ · #PR`.
+- Condition : Jérôme a écrit lui-même les parties ✋ concernées et sait les expliquer. En cas de doute, Claude lui pose une question de vérification avant de cocher.
+- Dates au jour près dans le suivi interne ; dans la Roadmap du README, seulement le mois (ex. « ✅ déc. 2026 »).
+- Une pause ne se rattrape pas en antidatant : on ne coche jamais une compétence sans PR fusionnée.
+
 ## Agents
 - `tuteur` : explique, pose des questions, corrige sans donner la solution.
 - `relecteur-tests` : juge la qualité des tests (utilité, cas limites, faux positifs).

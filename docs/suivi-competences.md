@@ -1,6 +1,6 @@
 # Suivi des compétences — JobFlow
 
-Une case = une compétence **pratiquée et que je sais expliquer**. Je coche dans une PR, ou directement dans l'issue [« Suivi des compétences »](https://github.com/JeromeDeBoysere/jobflow/issues/2) (cochable en un clic).
+Une case = une compétence **pratiquée et que je sais expliquer**. C'est Claude qui coche, quand la PR correspondante est fusionnée, avec la date et le lien : `- [x] Compétence — 2026-12-12 · #4`. Même liste dans l'issue [« Suivi des compétences »](https://github.com/JeromeDeBoysere/jobflow/issues/2).
 
 Détail des exercices : [`plan-apprentissage.md`](plan-apprentissage.md).
 
