@@ -2,18 +2,32 @@
 
 <span style="color:#388bfd">🎯 Une application pour suivre ses candidatures et analyser les offres d'emploi avec l'IA.</span>
 
-## Fonctionnalités (MVP)
+## Fonctionnalités
 
 | # | Fonctionnalité | Priorité |
 |---|---|---|
-| 1 | Inscription, connexion, déconnexion | Haute |
-| 2 | Ajouter, modifier, supprimer une candidature | Haute |
-| 3 | Kanban par statut : à envoyer, envoyée, entretien, offre, refus | Haute |
-| 4 | Relances : date de relance, liste « à relancer » | Moyenne |
-| 5 | Notes par candidature (texte, Markdown) | Moyenne |
-| 6 | Filtres : statut, entreprise, date | Moyenne |
-| 7 | IA : coller une offre → extraction structurée (titre, entreprise, compétences, lieu) | Haute (semaine 7) |
-| 8 | IA : comparaison des compétences de l'offre avec mon profil, validée par l'utilisateur | Moyenne |
+| 1 | Inscription, connexion, déconnexion | MVP (semaine 3) |
+| 2 | Ajouter, modifier, supprimer une candidature | MVP (semaine 2) |
+| 3 | Kanban par statut : à envoyer, envoyée, entretien, offre, refus | MVP (semaine 4) |
+| 4 | Relances : date de relance, liste « à relancer » | MVP si le temps le permet |
+| 5 | IA : coller une offre → extraction structurée (titre, entreprise, compétences, lieu), validée par l'utilisateur | Bonus (4 – 10 janv.) |
+| 6 | Notes par candidature (texte, Markdown) | Après le MVP |
+| 7 | Filtres : statut, entreprise, date | Après le MVP |
+| 8 | IA : comparaison des compétences de l'offre avec mon profil | Après le MVP |
+
+## Exigences techniques
+
+- API REST documentée par un contrat **OpenAPI** (généré depuis Zod), consultable sur `/docs`.
+- Chaque fonctionnalité a des **critères d'acceptation** dans son issue GitHub, traduits en tests avant le code.
+- CI verte obligatoire avant toute fusion.
+- Application en ligne (Render) dès la semaine 1.
+
+## Exemple de critères d'acceptation
+
+> **Issue** : « En tant que candidat, je veux ajouter une candidature afin de la suivre. »
+> - Étant connecté, quand j'envoie un poste et une entreprise valides, alors je reçois 201 et la candidature a le statut « à envoyer ».
+> - Quand le poste est vide, alors je reçois 400 avec un message clair.
+> - Sans être connecté, alors je reçois 401.
 
 ## Hors périmètre (pour l'instant)
 
