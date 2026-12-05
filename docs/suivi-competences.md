@@ -1,6 +1,6 @@
 # Suivi des compétences — JobFlow
 
-Une case = une compétence **pratiquée et que je sais expliquer**. C'est Claude qui coche, quand le travail correspondant est fusionné, avec la date : `- [x] Compétence — 12/12/2026`. Le résumé pour les recruteurs est dans le README (« Compétences acquises »). Même liste dans l'issue [« Suivi des compétences »](https://github.com/JeromeDeBoysere/jobflow/issues/2).
+Une case = une compétence **pratiquée et que je sais expliquer**. C'est Claude qui coche, quand le travail correspondant est fusionné, avec la date : `- [x] Compétence — 12/12/2026`. Le résumé pour les recruteurs est dans le README (« Compétences acquises »).
 
 Détail des exercices : [`plan-apprentissage.md`](plan-apprentissage.md).
 
