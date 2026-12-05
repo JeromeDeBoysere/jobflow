@@ -31,12 +31,19 @@ Next.js (App Router) + TypeScript · Express + TypeScript + Zod · OpenAPI (zod-
 - `onrender.com` est sur la Public Suffix List : deux services Render (web et api) sont des sites différents pour le navigateur. Les cookies de session passent donc par le proxy `rewrites` de Next (même origine), ou par un domaine personnel.
 - Offre gratuite Render : mise en veille, premier appel lent (le signaler dans le README).
 
+## Suivi des compétences (tenu par Claude)
+- Quand une PR est **fusionnée**, Claude coche les compétences qu'elle met en œuvre dans `docs/suivi-competences.md` et dans l'issue #2, avec la date : `- [x] Compétence — 12/12/2026`. Pas de numéro ni de lien de PR.
+- Claude met aussi à jour le tableau « Compétences acquises » du README : ⏳ quand une ligne est commencée, « ✅ déc. 2026 » (mois seulement) quand tout son contenu est coché. Ce tableau est lu par des recruteurs : pas de jargon de suivi.
+- Condition : Jérôme a écrit lui-même les parties ✋ concernées et sait les expliquer. En cas de doute, Claude lui pose une question de vérification avant de cocher.
+- On ne coche jamais une compétence sans PR fusionnée, et on n'antidate rien.
+
 ## Agents
 - `tuteur` : explique, pose des questions, corrige sans donner la solution.
 - `relecteur-tests` : juge la qualité des tests (utilité, cas limites, faux positifs).
 
 ## Documents de référence
-- `docs/plan-apprentissage.md` : le programme semaine par semaine (avec cases à cocher).
+- `docs/plan-apprentissage.md` : le programme semaine par semaine (exercices détaillés).
+- `docs/suivi-competences.md` : checklist des compétences à cocher (miroir de l'issue « Suivi des compétences »). Mettre aussi à jour le tableau « Compétences acquises » du README.
 - `docs/cahier-des-charges.md` : fonctionnalités et modèle de données.
 - `docs/workflow-ia.md` : qui fait quoi entre Jérôme et l'IA.
 - `docs/journal-decisions.md` : décisions datées (ne pas les rediscuter sans demande).

@@ -17,6 +17,27 @@ Application full stack de suivi de candidatures : kanban, relances, notes, et ex
 | Organisation | GitHub Issues + GitHub Projects (kanban), décisions en ADR (`docs/adr/`) |
 | IA | Claude Code avec garde-fous (hooks, worktrees, revue de PR) ; API LLM à sorties structurées (bonus janvier) |
 
+## Compétences acquises avec ce projet
+
+| Domaine | Technos et compétences | Statut |
+|---|---|---|
+| Front-end | React, Next.js (App Router), TypeScript | ⬜ |
+| Front-end | Tailwind CSS, shadcn/ui | ⬜ |
+| Back-end | Node.js, Express, TypeScript | ⬜ |
+| Back-end | API REST, validation avec Zod | ⬜ |
+| Back-end | Contrat OpenAPI, documentation Swagger | ⬜ |
+| Back-end | Authentification (sessions, cookies), autorisations | ⬜ |
+| Données | PostgreSQL, SQL | ⬜ |
+| Données | Prisma (schéma, migrations) | ⬜ |
+| Tests | Vitest, Supertest (tests d'API), tests écrits avant le code | ⬜ |
+| Tests | Playwright (tests de bout en bout) | ⬜ |
+| DevOps | Docker, Docker Compose | ⬜ |
+| DevOps | CI GitHub Actions, déploiement sur Render | ⬜ |
+| IA | Développement avec Claude Code et garde-fous (tests protégés, sessions en parallèle, revue de code) | ⏳ |
+| IA | Intégration d'un LLM (sorties structurées, validation humaine) | ⬜ |
+
+✅ acquis (avec le mois) · ⏳ en cours · ⬜ prévu
+
 ## Comment j'utilise l'IA
 
 _À compléter au fil du projet, avec des exemples réels (liens vers des PR)._
