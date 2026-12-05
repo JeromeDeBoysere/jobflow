@@ -17,17 +17,26 @@ Application full stack de suivi de candidatures : kanban, relances, notes, et ex
 | Organisation | GitHub Issues + GitHub Projects (kanban), décisions en ADR (`docs/adr/`) |
 | IA | Claude Code avec garde-fous (hooks, worktrees, revue de PR) ; API LLM à sorties structurées (bonus janvier) |
 
-## Roadmap
+## Compétences acquises avec ce projet
 
-| | Étape | Technos clés | Statut |
-|---|---|---|---|
-| 1 | Squelette en ligne (7 – 13 déc.) | Docker Compose, PostgreSQL, Express + TS, Vitest, GitHub Actions, Render | ⏳ |
-| 2 | API et base de données (14 – 20 déc.) | Prisma, REST, Zod, OpenAPI/Swagger, Supertest | ⬜ |
-| 3 | Authentification et front (21 – 27 déc.) | Better Auth, Next.js App Router | ⬜ |
-| 4 | Kanban, E2E, finitions (28 déc. – 3 janv.) | React, Tailwind, shadcn/ui, Playwright | ⬜ |
-| + | Extraction IA des offres (4 – 10 janv.) | API LLM, sorties structurées, évaluation | ⬜ |
+| Domaine | Technos et compétences | Statut |
+|---|---|---|
+| Front-end | React, Next.js (App Router), TypeScript | ⬜ |
+| Front-end | Tailwind CSS, shadcn/ui | ⬜ |
+| Back-end | Node.js, Express, TypeScript | ⬜ |
+| Back-end | API REST, validation avec Zod | ⬜ |
+| Back-end | Contrat OpenAPI, documentation Swagger | ⬜ |
+| Back-end | Authentification (sessions, cookies), autorisations | ⬜ |
+| Données | PostgreSQL, SQL | ⬜ |
+| Données | Prisma (schéma, migrations) | ⬜ |
+| Tests | Vitest, Supertest (tests d'API), tests écrits avant le code | ⬜ |
+| Tests | Playwright (tests de bout en bout) | ⬜ |
+| DevOps | Docker, Docker Compose | ⬜ |
+| DevOps | CI GitHub Actions, déploiement sur Render | ⬜ |
+| IA | Développement avec Claude Code et garde-fous (tests protégés, sessions en parallèle, revue de code) | ⏳ |
+| IA | Intégration d'un LLM (sorties structurées, validation humaine) | ⬜ |
 
-✅ fait (mois) · ⏳ en cours · ⬜ à venir — détail daté compétence par compétence : [`docs/suivi-competences.md`](docs/suivi-competences.md)
+✅ acquis (avec le mois) · ⏳ en cours · ⬜ prévu
 
 ## Comment j'utilise l'IA
 
