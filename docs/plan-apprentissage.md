@@ -68,6 +68,7 @@
 | - [ ] ✋ Erreurs | Middleware d'erreurs (400, 404, 500) |
 | - [ ] OpenAPI | Générer la spécification depuis les schémas Zod (`zod-to-openapi`) + page Swagger UI sur `/docs` |
 | - [ ] ✋ Contrat en CI | La CI régénère `openapi.json` et échoue s'il diffère de la version commitée |
+| - [ ] ✋ Husky | Hook pre-commit avec Husky + lint-staged : lint et formatage des fichiers modifiés avant chaque commit |
 | - [ ] 🤖 Parallèle | Exercice : deux fonctionnalités en même temps (ex. OpenAPI et seed), une session Claude Code par `git worktree`, une PR chacune |
 | - [ ] 🤖 IA | `relecteur-tests` propose des cas limites ; je garde ceux qui ont du sens et je les écris |
 
