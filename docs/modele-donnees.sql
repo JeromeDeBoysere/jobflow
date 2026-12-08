@@ -26,3 +26,10 @@ CREATE TABLE applications (
   follow_up_at DATE,
   created_at   TIMESTAMPTZ NOT NULL DEFAULT now()
 );
+
+CREATE TABLE notes (
+  id             UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  application_id UUID NOT NULL REFERENCES applications(id) ON DELETE CASCADE,
+  content        TEXT NOT NULL,
+  created_at     TIMESTAMPTZ NOT NULL DEFAULT now()
+);
