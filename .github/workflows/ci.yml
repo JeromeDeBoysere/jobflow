@@ -1,0 +1,15 @@
+name: CI
+on:
+  pull_request: # se déclenche à chaque PR
+
+jobs:
+  test:
+    runs-on: ubuntu-latest # machine Linux fournie par GitHub
+    steps:
+      - uses: actions/checkout@v7 # récupère ton code
+      - uses: pnpm/action-setup@v6 # installe pnpm (version de package.json)
+      - uses: actions/setup-node@v7 # installe Node
+        with:
+          node-version: 24
+      - run: pnpm i # installer les dépendances
+      - run: pnpm test # lancer les tests
