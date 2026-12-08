@@ -19,6 +19,7 @@
 | 2026-12-05 | Front et API sur la même origine via le proxy `rewrites` de Next | `onrender.com` est sur la Public Suffix List : sinon les cookies de session ne passent pas |
 | 2026-12-05 | Décisions d'architecture importantes en ADR (`docs/adr/`) | Les offres demandent des « recorded decisions » ; ce journal reste le résumé |
 | 2026-12-05 | Écartés pour ce projet : Kubernetes, FastAPI, NoSQL, React Native, NestJS, AWS/Azure | Avis croisé Claude / ChatGPT / Gemini : diluerait le MVP ; NestJS et MongoDB en formation (février) |
+| 2026-12-08 | Husky + lint-staged (hook pre-commit) en semaine 2, pas avant | Rien à vérifier tant qu'il n'y a pas de code ; la CI couvre déjà l'essentiel. En semaine 2, il attrape les erreurs avant même le commit |
 
 Débat ChatGPT / Gemini / Claude du 3 décembre 2026 à l'origine de ces choix.
 Révision du 5 décembre 2026 : nouvel avis croisé ChatGPT / Gemini / Claude, avec recherche d'offres belges récentes.
