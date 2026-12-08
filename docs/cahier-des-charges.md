@@ -29,6 +29,12 @@
 > - Quand le poste est vide, alors je reçois 400 avec un message clair.
 > - Sans être connecté, alors je reçois 401.
 
+## Règles métier (ajout d'une candidature)
+
+- Entreprise, poste et statut sont obligatoires ; l'adresse de l'offre est facultative.
+- Même entreprise et même poste qu'une candidature de moins d'1 mois : avertissement, puis choix d'enregistrer ou d'annuler.
+- Au passage au statut « envoyée » : date d'envoi proposée = aujourd'hui ; relance = date d'envoi + 1 mois ; les deux sont modifiables.
+
 ## Hors périmètre (pour l'instant)
 
 Envoi d'e-mails, application mobile, multi-langue, import LinkedIn.
