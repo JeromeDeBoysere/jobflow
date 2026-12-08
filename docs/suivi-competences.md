@@ -19,7 +19,7 @@ Détail des exercices : [`plan-apprentissage.md`](plan-apprentissage.md).
 - [ ] Me connecter à la base dans le conteneur
 
 **Node / TypeScript**
-- [ ] Monorepo pnpm (workspaces)
+- [x] Monorepo pnpm (workspaces) — 08/12/2026
 - [ ] Express + TypeScript : route GET /health
 
 **Tests**
