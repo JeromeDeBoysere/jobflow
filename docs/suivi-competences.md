@@ -20,10 +20,10 @@ Détail des exercices : [`plan-apprentissage.md`](plan-apprentissage.md).
 
 **Node / TypeScript**
 - [x] Monorepo pnpm (workspaces) — 08/12/2026
-- [ ] Express + TypeScript : route GET /health
+- [x] Express + TypeScript : route GET /health — 09/12/2026
 
 **Tests**
-- [ ] Vitest + Supertest : 1er test (/health renvoie 200)
+- [x] Vitest + Supertest : 1er test (/health renvoie 200) — 09/12/2026
 
 **CI/CD**
 - [ ] GitHub Actions : install, lint, tests à chaque PR

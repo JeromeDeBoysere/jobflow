@@ -29,7 +29,7 @@ Application full stack de suivi de candidatures : kanban, relances, notes, et ex
 | Back-end | Authentification (sessions, cookies), autorisations | ⬜ |
 | Données | PostgreSQL, SQL | ⏳ |
 | Données | Prisma (schéma, migrations) | ⬜ |
-| Tests | Vitest, Supertest (tests d'API), tests écrits avant le code | ⬜ |
+| Tests | Vitest, Supertest (tests d'API), tests écrits avant le code | ⏳ |
 | Tests | Playwright (tests de bout en bout) | ⬜ |
 | DevOps | Docker, Docker Compose | ⬜ |
 | DevOps | CI GitHub Actions, déploiement sur Render | ⬜ |
