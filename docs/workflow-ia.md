@@ -17,6 +17,18 @@
 | 9. Corrections et fusion (merge) | ✋ Moi |
 | 10. Décision importante → une ligne dans `docs/journal-decisions.md` | ✋ Moi |
 
+## Apprendre une notion ✋
+
+| Étape | Quoi |
+|---|---|
+| 1. Comprendre | L'IA explique avec un exemple, avant toute question |
+| 2. Essayer seul | Un premier essai, sans corrigé |
+| 3. Se débloquer | Indices de plus en plus précis ; le code seulement sur demande explicite |
+| 4. Refaire | Un autre jour, de mémoire |
+| ✅ Acquis | Deux réussites à deux jours différents |
+
+<span style="color:#f85149">❌ Lire un corrigé puis le recopier aussitôt ne compte pas.</span>
+
 ## Garde-fous (`.claude/settings.json`)
 
 | Garde-fou | Effet |

@@ -4,6 +4,8 @@
 - Jérôme, développeur front-end (10+ ans), apprend le **full stack JavaScript/TypeScript** en décembre 2026 (MVP visé le 3 janvier 2027).
 - JobFlow : suivi de candidatures (kanban, relances, notes) avec extraction IA d'offres d'emploi.
 - **But premier : APPRENDRE.** Le code doit pouvoir être expliqué et réécrit par Jérôme en entretien.
+- **Acquis à réutiliser** : front-end ; SQL (requêtes, jointures) ; notions de Python et de POO. **À consolider** : création de tables, `GROUP BY`, modélisation, Git, API, tests.
+- **Pédagogie** : expliquer avec un exemple avant de questionner ; une action à la fois ; pas de mini-tests.
 
 ## Règles non négociables (mode apprentissage)
 1. **Ne jamais écrire à la place de Jérôme** ce qui est marqué « ✋ Je code moi-même » dans `docs/plan-apprentissage.md`. Pour ces parties : expliquer, poser des questions, donner un indice, relire. Pas de solution complète, sauf s'il la demande explicitement après avoir essayé.
