@@ -11,8 +11,8 @@ Détail des exercices : [`plan-apprentissage.md`](plan-apprentissage.md).
 - [ ] GitHub Projects : tableau kanban
 
 **SQL**
-- [ ] Modèle de données (tables, relations, clés)
-- [ ] CREATE TABLE écrits à la main
+- [x] Modèle de données (tables, relations, clés) — 08/12/2026
+- [x] CREATE TABLE écrits à la main — 08/12/2026
 
 **Docker**
 - [ ] docker-compose.yml avec PostgreSQL
