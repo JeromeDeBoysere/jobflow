@@ -1,3 +1,5 @@
 import { app } from "./app.js";
 
-app.listen(3000, () => console.log("Server on!"));
+const port = process.env.PORT ?? 3000;
+
+app.listen(port, () => console.log(`Server on! Port ${port}`));
