@@ -13,3 +13,16 @@ CREATE TABLE companies (
   city       TEXT,
   created_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
+
+CREATE TABLE applications (
+  id           UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  user_id      UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  company_id   UUID NOT NULL REFERENCES companies(id) ON DELETE CASCADE,
+  position     TEXT NOT NULL,
+  status       TEXT NOT NULL DEFAULT 'envoyee'
+               CHECK (status IN ('a_envoyer', 'envoyee', 'entretien', 'offre', 'refus')),
+  job_url      TEXT,
+  sent_at      DATE,
+  follow_up_at DATE,
+  created_at   TIMESTAMPTZ NOT NULL DEFAULT now()
+);
