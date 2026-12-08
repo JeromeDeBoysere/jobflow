@@ -23,7 +23,7 @@ Application full stack de suivi de candidatures : kanban, relances, notes, et ex
 |---|---|---|
 | Front-end | React, Next.js (App Router), TypeScript | ⬜ |
 | Front-end | Tailwind CSS, shadcn/ui | ⬜ |
-| Back-end | Node.js, Express, TypeScript | ⬜ |
+| Back-end | Node.js, Express, TypeScript | ⏳ |
 | Back-end | API REST, validation avec Zod | ⬜ |
 | Back-end | Contrat OpenAPI, documentation Swagger | ⬜ |
 | Back-end | Authentification (sessions, cookies), autorisations | ⬜ |
