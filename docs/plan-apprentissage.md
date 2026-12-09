@@ -37,15 +37,15 @@
 
 | Bloc (≤ 15 min à 1 h) | Contenu |
 |---|---|
-| - [ ] ✋ GitHub Issues | 8 à 10 user stories (« En tant que…, je veux…, afin de… ») avec **critères d'acceptation** ; un GitHub Project en kanban |
-| - [ ] ✋ Conception | Modèle de données sur papier (tables, relations) |
+| - [x] ✋ GitHub Issues | 8 à 10 user stories (« En tant que…, je veux…, afin de… ») avec **critères d'acceptation** ; un GitHub Project en kanban |
+| - [x] ✋ Conception | Modèle de données sur papier (tables, relations) |
 | - [x] ✋ SQL | `CREATE TABLE` de chaque table à la main → `docs/modele-donnees.sql` (1 journée max) |
-| - [ ] ✋ Docker | `docker-compose.yml` avec PostgreSQL ; s'y connecter et lancer le SQL |
-| - [ ] ✋ Monorepo | `pnpm` workspaces ; créer `apps/api` (Express + TypeScript), route `GET /health` |
-| - [ ] ✋ Test | 1er test Vitest + Supertest : `GET /health` renvoie 200 |
-| - [ ] ✋ GitHub Actions | Pipeline : install → lint → tests à chaque pull request |
-| - [ ] Render | Mettre l'API en ligne (squelette) |
-| - [ ] 🤖 Garde-fous | Vérifier que les hooks de `.claude/settings.json` bloquent bien l'IA sur un fichier de test |
+| - [x] ✋ Docker | `docker-compose.yml` avec PostgreSQL ; s'y connecter et lancer le SQL |
+| - [x] ✋ Monorepo | `pnpm` workspaces ; créer `apps/api` (Express + TypeScript), route `GET /health` |
+| - [x] ✋ Test | 1er test Vitest + Supertest : `GET /health` renvoie 200 |
+| - [x] ✋ GitHub Actions | Pipeline : install → lint → tests à chaque pull request |
+| - [x] Render | Mettre l'API en ligne (squelette) |
+| - [x] 🤖 Garde-fous | Vérifier que les hooks de `.claude/settings.json` bloquent bien l'IA sur un fichier de test |
 
 **Livrable** : issues rédigées, `docs/modele-donnees.sql`, `/health` en ligne, CI verte.
 
