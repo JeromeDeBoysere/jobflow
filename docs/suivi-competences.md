@@ -7,8 +7,8 @@ Détail des exercices : [`plan-apprentissage.md`](plan-apprentissage.md).
 ## Semaine 1 — 7 au 13 déc. — Conception et squelette qui tourne
 
 **Organisation**
-- [ ] GitHub Issues : 8 à 10 user stories avec critères d'acceptation
-- [ ] GitHub Projects : tableau kanban
+- [x] GitHub Issues : 8 à 10 user stories avec critères d'acceptation — 09/12/2026
+- [x] GitHub Projects : tableau kanban — 09/12/2026
 
 **SQL**
 - [x] Modèle de données (tables, relations, clés) — 08/12/2026
@@ -16,7 +16,7 @@ Détail des exercices : [`plan-apprentissage.md`](plan-apprentissage.md).
 
 **Docker**
 - [x] docker-compose.yml avec PostgreSQL — 09/12/2026
-- [ ] Me connecter à la base dans le conteneur
+- [x] Me connecter à la base dans le conteneur — 09/12/2026
 
 **Node / TypeScript**
 - [x] Monorepo pnpm (workspaces) — 08/12/2026
@@ -26,11 +26,11 @@ Détail des exercices : [`plan-apprentissage.md`](plan-apprentissage.md).
 - [x] Vitest + Supertest : 1er test (/health renvoie 200) — 09/12/2026
 
 **CI/CD**
-- [ ] GitHub Actions : install, lint, tests à chaque PR
+- [x] GitHub Actions : install, lint, tests à chaque PR — 09/12/2026
 - [x] Render : API en ligne — 09/12/2026
 
 **IA**
-- [ ] Vérifier que le hook bloque l'IA sur un fichier de test
+- [x] Vérifier que le hook bloque l'IA sur un fichier de test — 09/12/2026
 
 ## Semaine 2 — 14 au 20 déc. — Base de données, CRUD, OpenAPI
 
