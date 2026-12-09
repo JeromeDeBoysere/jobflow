@@ -60,7 +60,7 @@
 
 | Bloc | Contenu |
 |---|---|
-| - [ ] ✋ SQL | 10 requêtes à la main (JOIN, GROUP BY, HAVING, INSERT/UPDATE) → `docs/requetes.sql` (½ journée) |
+| - [x] ✋ SQL | 10 requêtes à la main (JOIN, GROUP BY, HAVING, INSERT/UPDATE) → `docs/requetes.sql` (½ journée) |
 | - [ ] ✋ Prisma | `schema.prisma` (traduction du modèle), migration, script de données de test (seed) |
 | - [ ] ✋ Tests d'abord | Tests Supertest du CRUD à partir des critères d'acceptation (201, 400, 404) |
 | - [ ] ✋ REST | CRUD des candidatures : GET, POST, PATCH, DELETE |
