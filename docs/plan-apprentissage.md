@@ -90,7 +90,7 @@
 | - [ ] ✋ Supertest | Tests : 401 sans connexion, 403/404 sur la candidature d'un autre |
 | - [ ] ✋ Next.js | Créer `apps/web` (App Router), page de connexion |
 | - [ ] ✋ Proxy | `rewrites` Next : `/api/*` → API Express (même origine pour les cookies) |
-| - [x] Render | Mettre le front en ligne ; tester la connexion en production |
+| - [ ] Render | Mettre le front en ligne ; tester la connexion en production |
 | - [ ] 💡 Comprendre | Session, cookie HttpOnly, SameSite, CORS, hachage du mot de passe : savoir l'expliquer |
 
 <span style="color:#e3893b">⚠️ `onrender.com` est sur la Public Suffix List : `web.onrender.com` et `api.onrender.com` sont deux sites différents pour le navigateur. Sans proxy (ou domaine perso), le cookie de session ne suit pas.</span>
