@@ -35,7 +35,7 @@ Détail des exercices : [`plan-apprentissage.md`](plan-apprentissage.md).
 ## Semaine 2 — 14 au 20 déc. — Base de données, CRUD, OpenAPI
 
 **SQL**
-- [ ] 10 requêtes : JOIN, GROUP BY, HAVING, INSERT, UPDATE
+- [x] 10 requêtes : JOIN, GROUP BY, HAVING, INSERT, UPDATE — 09/12/2026
 
 **Prisma**
 - [ ] schema.prisma

@@ -44,8 +44,8 @@
 | - [x] ✋ Monorepo | `pnpm` workspaces ; créer `apps/api` (Express + TypeScript), route `GET /health` |
 | - [x] ✋ Test | 1er test Vitest + Supertest : `GET /health` renvoie 200 |
 | - [x] ✋ GitHub Actions | Pipeline : install → lint → tests à chaque pull request |
-| - [ ] Render | Mettre l'API en ligne (squelette) |
-| - [ ] 🤖 Garde-fous | Vérifier que les hooks de `.claude/settings.json` bloquent bien l'IA sur un fichier de test |
+| - [x] Render | Mettre l'API en ligne (squelette) |
+| - [x] 🤖 Garde-fous | Vérifier que les hooks de `.claude/settings.json` bloquent bien l'IA sur un fichier de test |
 
 **Livrable** : issues rédigées, `docs/modele-donnees.sql`, `/health` en ligne, CI verte.
 
@@ -90,7 +90,7 @@
 | - [ ] ✋ Supertest | Tests : 401 sans connexion, 403/404 sur la candidature d'un autre |
 | - [ ] ✋ Next.js | Créer `apps/web` (App Router), page de connexion |
 | - [ ] ✋ Proxy | `rewrites` Next : `/api/*` → API Express (même origine pour les cookies) |
-| - [ ] Render | Mettre le front en ligne ; tester la connexion en production |
+| - [x] Render | Mettre le front en ligne ; tester la connexion en production |
 | - [ ] 💡 Comprendre | Session, cookie HttpOnly, SameSite, CORS, hachage du mot de passe : savoir l'expliquer |
 
 <span style="color:#e3893b">⚠️ `onrender.com` est sur la Public Suffix List : `web.onrender.com` et `api.onrender.com` sont deux sites différents pour le navigateur. Sans proxy (ou domaine perso), le cookie de session ne suit pas.</span>
