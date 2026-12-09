@@ -15,7 +15,7 @@ Détail des exercices : [`plan-apprentissage.md`](plan-apprentissage.md).
 - [x] CREATE TABLE écrits à la main — 08/12/2026
 
 **Docker**
-- [ ] docker-compose.yml avec PostgreSQL
+- [x] docker-compose.yml avec PostgreSQL — 09/12/2026
 - [ ] Me connecter à la base dans le conteneur
 
 **Node / TypeScript**
@@ -27,7 +27,7 @@ Détail des exercices : [`plan-apprentissage.md`](plan-apprentissage.md).
 
 **CI/CD**
 - [ ] GitHub Actions : install, lint, tests à chaque PR
-- [ ] Render : API en ligne
+- [x] Render : API en ligne — 09/12/2026
 
 **IA**
 - [ ] Vérifier que le hook bloque l'IA sur un fichier de test
