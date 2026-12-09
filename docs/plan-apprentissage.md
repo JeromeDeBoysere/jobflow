@@ -39,7 +39,7 @@
 |---|---|
 | - [ ] ✋ GitHub Issues | 8 à 10 user stories (« En tant que…, je veux…, afin de… ») avec **critères d'acceptation** ; un GitHub Project en kanban |
 | - [ ] ✋ Conception | Modèle de données sur papier (tables, relations) |
-| - [ ] ✋ SQL | `CREATE TABLE` de chaque table à la main → `docs/modele-donnees.sql` (1 journée max) |
+| - [x] ✋ SQL | `CREATE TABLE` de chaque table à la main → `docs/modele-donnees.sql` (1 journée max) |
 | - [ ] ✋ Docker | `docker-compose.yml` avec PostgreSQL ; s'y connecter et lancer le SQL |
 | - [ ] ✋ Monorepo | `pnpm` workspaces ; créer `apps/api` (Express + TypeScript), route `GET /health` |
 | - [ ] ✋ Test | 1er test Vitest + Supertest : `GET /health` renvoie 200 |
@@ -60,7 +60,7 @@
 
 | Bloc | Contenu |
 |---|---|
-| - [ ] ✋ SQL | 10 requêtes à la main (JOIN, GROUP BY, HAVING, INSERT/UPDATE) → `docs/requetes.sql` (½ journée) |
+| - [x] ✋ SQL | 10 requêtes à la main (JOIN, GROUP BY, HAVING, INSERT/UPDATE) → `docs/requetes.sql` (½ journée) |
 | - [ ] ✋ Prisma | `schema.prisma` (traduction du modèle), migration, script de données de test (seed) |
 | - [ ] ✋ Tests d'abord | Tests Supertest du CRUD à partir des critères d'acceptation (201, 400, 404) |
 | - [ ] ✋ REST | CRUD des candidatures : GET, POST, PATCH, DELETE |
