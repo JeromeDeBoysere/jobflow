@@ -12,4 +12,5 @@ jobs:
         with:
           node-version: 24
       - run: pnpm i # installer les dépendances
+      - run: pnpm lint # analyser le code (lint)
       - run: pnpm test # lancer les tests
