@@ -7,18 +7,19 @@
 | # | Fonctionnalité | Priorité |
 |---|---|---|
 | 1 | Inscription, connexion, déconnexion | V2 |
-| 2 | Ajouter, modifier, supprimer une candidature, changer son statut | V1 (MVP, 10 janv.) |
+| 2 | Ajouter, modifier, supprimer une candidature, changer son statut | V1 (MVP, janvier) |
 | 3 | Kanban par statut : à envoyer, envoyée, entretien, offre, refus | V3 (en V1 : liste + statut) |
 | 4 | Relances : date de relance, liste « à relancer » | Après la V2 |
 | 5 | IA : coller une offre → extraction structurée (titre, entreprise, compétences, lieu), validée par l'utilisateur | V2 |
 | 6 | Notes par candidature (texte, Markdown) | Après le MVP |
 | 7 | Filtres : statut, entreprise, date | Après le MVP |
-| 8 | IA : résumé « mon profil face à cette offre » | V3 |
+| 8 | IA : agent qui propose les relances (tool use) | V3 |
 | 9 | IA : recherche d'offres similaires (RAG, pgvector) | V3 |
+| 10 | IA : résumé « mon profil face à cette offre » | V3 (option) |
 
 ## Exigences techniques
 
-- API REST documentée par un contrat **OpenAPI** (généré depuis Zod), consultable sur `/docs`.
+- API REST documentée par un contrat **OpenAPI** (V2) (généré depuis Zod), consultable sur `/docs`.
 - Chaque fonctionnalité a des **critères d'acceptation** dans son issue GitHub, traduits en tests avant le code.
 - CI verte obligatoire avant toute fusion.
 - Application en ligne (Render) dès la semaine 1.

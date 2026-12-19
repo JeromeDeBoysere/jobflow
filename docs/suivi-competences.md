@@ -54,18 +54,17 @@ Détail des exercices : [`plan-apprentissage.md`](plan-apprentissage.md).
 **Tests**
 - [ ] Tests Supertest écrits avant le code (acceptance-first)
 - [ ] Tests unitaires Vitest des services
-- [ ] 2 ou 3 tests de composants (Vitest + Testing Library)
+- [ ] Tests de composants (Vitest + Testing Library)
 - [ ] relecteur-tests : cas limites relus et ajoutés par moi
-
-**Sécurité**
-- [ ] Dependabot et CodeQL activés
 
 **React / Next**
 - [ ] Créer apps/web (App Router)
 - [ ] Proxy rewrites /api → Express
-- [ ] Liste des candidatures (fetch + useState, puis TanStack Query)
-- [ ] Formulaire d'ajout (useMutation), chargement et erreurs
-- [ ] Changement de statut
+- [ ] Liste des candidatures (fetch + useState)
+- [ ] Formulaire d'ajout et de modification
+- [ ] Suppression et changement de statut
+- [ ] Chargement, erreurs et liste vide
+- [ ] TanStack Query (si le temps)
 
 **UI**
 - [ ] Tailwind + shadcn/ui
@@ -76,10 +75,6 @@ Détail des exercices : [`plan-apprentissage.md`](plan-apprentissage.md).
 **Docs**
 - [ ] README : lien en ligne, GIF ou captures, architecture, installation, « Comment j'utilise l'IA »
 
-**Si le temps**
-- [ ] 1 test Playwright
-- [ ] OpenAPI : spec générée depuis Zod + Swagger UI sur /docs
-
 **Entretien**
 - [ ] Expliquer chaque partie à voix haute, sans IA
 - [ ] Recoder une route CRUD de mémoire en 30 min
@@ -88,23 +83,21 @@ Détail des exercices : [`plan-apprentissage.md`](plan-apprentissage.md).
 **CV**
 - [ ] Ajouter seulement ce qui est coché ici
 
-## V2 — 11 janv. à mi-févr. — Connexion, IA, tests E2E
+## V2 — 11 janv. à fin févr. — Connexion, IA, API documentée
 
 **Auth**
 - [ ] Better Auth : inscription, connexion, session cookie
 - [ ] Tables Better Auth conciliées avec users
 - [ ] Middleware d'autorisation (mes candidatures seulement)
-- [ ] Savoir expliquer : cookie HttpOnly, SameSite, CORS, JWT vs cookie, hachage
+- [ ] Savoir expliquer : cookie HttpOnly, SameSite, CORS, JWT vs cookie, OAuth2, hachage
 - [ ] Connexion testée en production
 
 **Tests**
 - [ ] Tests 401, 403/404
-- [ ] Playwright : connexion → ajout → visible dans la liste
-- [ ] Playwright dans la CI
+- [ ] Playwright : connexion → ajout → visible dans la liste, en CI
 
 **Sécurité**
 - [ ] docs/securite.md (OWASP top 10)
-- [ ] pnpm audit dans la CI
 
 **LLM**
 - [ ] Jeu d'évaluation : 5 à 10 vraies offres + résultat attendu
@@ -115,19 +108,21 @@ Détail des exercices : [`plan-apprentissage.md`](plan-apprentissage.md).
 - [ ] Tests avec LLM simulé (mock)
 - [ ] docs/ia-responsable.md (données personnelles, budget, injection de prompt)
 
-**Outils**
-- [ ] Husky + lint-staged
-- [ ] Revue Claude automatique des PR (/install-github-app)
+**OpenAPI**
+- [ ] Spec générée depuis Zod (zod-to-openapi)
+- [ ] Swagger UI sur /docs
+- [ ] CI : échoue si openapi.json n'est pas à jour
+
+**Docs**
 - [ ] Réécrire les ADR avec mes mots
 
-## V3 — ensuite
+## V3 — après la V2, sans date
 
+- [ ] Agent simple avec outils (tool use)
 - [ ] RAG : pgvector + embeddings, offres similaires
-- [ ] Connexion GitHub (OAuth2 / OpenID Connect)
-- [ ] Résumé profil / offre
-- [ ] Vue kanban
-- [ ] Chat sur mes candidatures
-- [ ] Agent simple avec outils
-- [ ] Optimisation : index, EXPLAIN ANALYZE, Lighthouse
-- [ ] 2 sessions Claude Code en parallèle (git worktree)
-- [ ] Types générés depuis OpenAPI, MSW
+- [ ] Options : résumé profil/offre, kanban, OAuth GitHub, Dockerfile en CI, Dependabot + CodeQL, Husky, AWS, optimisation, worktrees, revue IA des PR
+
+**Notions (hors projet)**
+- [ ] Redux : principe et différence avec TanStack Query
+- [ ] Kubernetes : pod, déploiement, service
+- [ ] NestJS : modules, injection de dépendances

@@ -1,8 +1,10 @@
-# Plan d'apprentissage — V1 (MVP) le 10 janvier 2027, V2 mi-février
+# Plan d'apprentissage — V1 (MVP) avant l'entretien de formation (objectif 10 janvier 2027), V2 fin février
 
 **Légende** : <span style="color:#388bfd">🎯 idée</span> · <span style="color:#a371f7">👉 je veux…</span> · <span style="color:#2ea043">✅ correct</span> · <span style="color:#f85149">❌ faux</span> · <span style="color:#e3893b">⚠️ piège</span> · <span style="color:#d29922">💡 pourquoi</span> · 🧠 mini-test · ✋ je code moi-même · 🤖 l'IA peut aider
 
-<span style="color:#388bfd">🎯 **Le but** : le 10 janvier, une V1 (MVP) **en ligne, testée et documentée**, que je sais **expliquer**. Puis une V2 avec connexion et IA vers mi-février. Le CV est mis à jour au fur et à mesure, seulement avec ce qui est réellement fait.</span>
+<span style="color:#388bfd">🎯 **Le but** : une V1 (MVP) **en ligne, testée et documentée**, que je sais **expliquer**, avant mon entretien de formation (objectif : 10 janvier). Puis une V2 avec connexion et IA fin février. Le CV est mis à jour au fur et à mesure, seulement avec ce qui est réellement fait.</span>
+
+<span style="color:#d29922">💡 **Les candidatures passent avant le projet** : 4 à 5 candidatures ciblées par semaine, dès maintenant (front-end React medior d'abord). Mes 12 ans de front sont déjà mon meilleur argument ; le projet vient en plus.</span>
 
 <span style="color:#d29922">💡 **La règle des 70/20/10** : 70 % du temps à coder et déboguer soi-même, 20 % avec l'IA, 10 % de documentation.</span>
 
@@ -10,7 +12,7 @@
 
 <span style="color:#d29922">💡 **Règle anti-tutoriel** : j'écris moi-même les routes, les services et le code Prisma ; l'IA relit. Chaque semaine, 5 lignes dans un journal « ce que j'ai compris » (prépare aussi les entretiens).</span>
 
-<span style="color:#d29922">💡 **Les candidatures passent avant le projet** : 4 à 5 candidatures ciblées par semaine (front-end React medior d'abord).</span>
+<span style="color:#d29922">💡 **Peu de technos, bien maîtrisées** : une fonctionnalité IA solide vaut mieux que trois fragiles. Avis croisé du 19/12 (3 avis experts sur 53 offres belges lues, ChatGPT, Gemini).</span>
 
 | Étape | Dates | Thème |
 |---|---|---|
@@ -19,12 +21,12 @@
 | Pause | 14 – 27 déc. | Vacances (requêtes SQL faites avant) |
 | V1 – A | 28 – 30 déc. | Base de données (Prisma) et CRUD de l'API, avec tests |
 | — | 31 déc. – 1er janv. | Off |
-| V1 – B | 2 – 4 janv. | Zod, erreurs, début du front |
-| V1 – C | 5 – 10 janv. | Front React + TanStack Query, mise en ligne → **V1 (MVP) le 10 janv.** |
-| V2 | 11 janv. – mi-févr. (au plus tard fin févr.) | Connexion, extraction IA des offres, Playwright, sécurité |
-| V3 | ensuite, en postulant | RAG (pgvector), connexion GitHub, résumé profil/offre, chat, agent |
+| V1 – B | 2 – 4 janv. | Zod, erreurs, puis début du front |
+| V1 – C | 5 – 10 janv. | Front React, mise en ligne → **V1 (MVP)**. Plus de nouvelle fonctionnalité après le 8 janv. : les 9 et 10 servent à la mise en ligne et au README |
+| V2 | 11 janv. – fin févr. | Connexion, extraction IA des offres, OpenAPI, 1 test E2E, sécurité |
+| V3 | après la V2, sans date | Agent simple, puis RAG ; options |
 
-<span style="color:#e3893b">⚠️ Si je prends du retard, ordre de sacrifice pour la V1 : OpenAPI → finitions visuelles shadcn/ui → changement de statut (un simple select suffit). On ne coupe jamais les tests ni la mise en ligne.</span>
+<span style="color:#e3893b">⚠️ **Plancher de la V1** (non négociable) : CRUD de l'API avec Zod et tests, liste + formulaire en React, en ligne, README. Si je prends du retard, on coupe dans cet ordre : TanStack Query (rester sur `fetch`) → finitions visuelles shadcn/ui → tests de composants (1 seul). On ne coupe jamais les tests de l'API ni la mise en ligne.</span>
 
 ---
 
@@ -70,13 +72,12 @@
 | Bloc | Contenu |
 |---|---|
 | - [x] ✋ SQL | 10 requêtes à la main (JOIN, GROUP BY, HAVING, INSERT/UPDATE) → `docs/requetes.sql` (½ journée) |
-| - [ ] ✋ Hébergement de la base | Choisir où vit la base en ligne (Neon, qui gère aussi pgvector, ou Render) et l'inscrire au journal |
+| - [ ] ✋ Hébergement de la base | Choisir où vit la base en ligne (Neon ou Render : vérifier les limites de l'offre gratuite) et l'inscrire au journal |
 | - [ ] ✋ Prisma | `prisma db pull` (Prisma lit la base existante), puis Prisma devient la seule source de vérité : migrations, script de données de démo (seed) |
 | - [ ] ✋ Tests d'abord | Tests Supertest du CRUD à partir des critères d'acceptation (201, 400, 404) |
 | - [ ] ✋ REST | CRUD des candidatures : GET, POST, PATCH, DELETE |
 | - [ ] ✋ Architecture | Séparer routes / services / accès aux données |
 | - [ ] ✋ Tests unitaires | Vitest sur les services (règles métier, sans base ni HTTP) |
-| - [ ] Sécurité (30 min) | Dependabot et CodeQL activés sur le dépôt |
 
 <span style="color:#e3893b">⚠️ Une seule source de vérité pour le schéma : après `prisma db pull`, on ne modifie plus `docs/modele-donnees.sql` à la main, on passe par les migrations Prisma.</span>
 
@@ -93,6 +94,7 @@
 | - [ ] ✋ Erreurs | Middleware d'erreurs (400, 404, 500) |
 | - [ ] ✋ Next.js | Créer `apps/web` (App Router) |
 | - [ ] ✋ Proxy | `rewrites` Next : `/api/*` → API Express (même origine) |
+| - [ ] ✋ Liste | Page liste des candidatures avec `fetch` + `useState` |
 | - [ ] 🤖 IA | `relecteur-tests` propose des cas limites ; je garde ceux qui ont du sens et je les écris |
 
 ---
@@ -103,25 +105,27 @@
 
 | Bloc | Contenu |
 |---|---|
-| - [ ] ✋ Liste | Page liste des candidatures : d'abord avec `fetch` + `useState`, puis avec **TanStack Query** (`useQuery`) |
-| - [ ] ✋ Formulaire | Ajouter une candidature (`useMutation`), gestion du chargement et des erreurs |
-| - [ ] ✋ Statut | Changer le statut d'une candidature (un select suffit) |
+| - [ ] ✋ Formulaire | Ajouter et modifier une candidature |
+| - [ ] ✋ Suppression et statut | Supprimer une candidature ; changer son statut (un select suffit) |
+| - [ ] ✋ États | Chargement, erreurs et liste vide gérés proprement |
+| - [ ] ✋ Tests front | 1 à 3 tests de composants (Vitest + Testing Library) |
+| - [ ] ✋ TanStack Query (si le temps) | Remplacer `fetch` + `useState` par `useQuery` / `useMutation` : savoir expliquer ce que ça apporte |
 | - [ ] 🤖 IA | Composants d'interface répétitifs (shadcn/ui), relus par moi |
-| - [ ] ✋ Tests front | 2 ou 3 tests de composants (Vitest + Testing Library) |
-| - [ ] Render | Mettre le front en ligne |
-| - [ ] README | Lien en ligne, GIF ou captures, architecture, installation, choix techniques, « Comment j'utilise l'IA » |
-| - [ ] Si le temps | 1 test Playwright (ajouter une candidature → visible dans la liste) ; page OpenAPI minimale (`zod-to-openapi` + Swagger UI sur `/docs`) |
+| - [ ] Render | Mettre le front en ligne (le 9 janv. au plus tard) |
+| - [ ] README | Lien en ligne, GIF ou captures, architecture, installation, choix techniques, « Vitest (API compatible Jest) », et **« Comment j'utilise l'IA »** : Claude Code, hooks qui protègent les tests, revue |
 | - [ ] ✋ Entraînement | Expliquer chaque partie à voix haute, sans IA ; recoder une route CRUD de mémoire en 30 minutes |
 | - [ ] CV | Ajouter les compétences réellement pratiquées (voir l'antisèche) |
 
 🧠 **Mini-test** : Server Component ou Client Component pour un bouton avec `onClick` ?
 <details><summary>Réponse</summary>Client Component (`"use client"`) : l'interactivité s'exécute dans le navigateur.</details>
 
-**Pour un entretien (formation ou emploi)** : démo en ligne de 3 minutes, schéma de la base, une requête SQL expliquée, une route avec son test, CI au vert, une petite modification en direct sans IA.
+**Pour l'entretien (formation ou emploi)** : démo en ligne de 3 minutes, schéma de la base, une requête SQL expliquée, une route avec son test, CI au vert, une petite modification en direct sans IA. Nommer honnêtement ce qui me manque encore (back-end) et ce que la formation m'apportera.
 
 ---
 
-## V2 — Connexion, IA et tests E2E (11 janv. – mi-févr., au plus tard fin févr.)
+## V2 — Connexion, IA et API documentée (11 janv. – fin févr.)
+
+<span style="color:#e3893b">⚠️ La formation peut démarrer début février : si c'est le cas, la V2 avance à son rythme, sans pression de date.</span>
 
 ### Connexion et sécurité
 
@@ -134,8 +138,8 @@
 | - [ ] ✋ Autorisation | Middleware : refuser l'accès aux candidatures d'un autre utilisateur |
 | - [ ] ✋ Supertest | Tests : 401 sans connexion, 403/404 sur la candidature d'un autre |
 | - [ ] Render | Tester la connexion en production (`baseURL`, `trustedOrigins`) |
-| - [ ] 💡 Comprendre | Session, cookie HttpOnly, SameSite, CORS, JWT vs cookie, hachage du mot de passe : savoir l'expliquer |
-| - [ ] ✋ Sécurité | `docs/securite.md` : l'OWASP top 10 appliqué à JobFlow ; `pnpm audit` dans la CI |
+| - [ ] 💡 Comprendre | Session, cookie HttpOnly, SameSite, CORS, JWT vs cookie, OAuth2 (principe), hachage du mot de passe : savoir l'expliquer |
+| - [ ] ✋ Sécurité | `docs/securite.md` : l'OWASP top 10 appliqué à JobFlow |
 
 <span style="color:#e3893b">⚠️ `onrender.com` est sur la Public Suffix List : `web.onrender.com` et `api.onrender.com` sont deux sites différents pour le navigateur. Sans proxy (ou domaine perso), le cookie de session ne suit pas.</span>
 
@@ -162,31 +166,31 @@
 
 <span style="color:#e3893b">⚠️ Le texte d'une offre peut contenir des instructions cachées (injection de prompt) : on ne fait confiance qu'à la sortie validée par Zod.</span>
 
-### Tests E2E et finitions
+### API documentée et test de bout en bout
 
 | Bloc | Contenu |
 |---|---|
-| - [ ] ✋ Playwright | Parcours : connexion → ajout d'une candidature → visible dans la liste |
-| - [ ] ✋ CI | Ajouter Playwright au pipeline GitHub Actions |
-| - [ ] Husky | Hook pre-commit avec Husky + lint-staged |
-| - [ ] 🤖 Revue | Revue Claude automatique des PR (`/install-github-app`) |
+| - [ ] OpenAPI | Spécification générée depuis les schémas Zod (`zod-to-openapi`) + Swagger UI sur `/docs` |
+| - [ ] ✋ Contrat en CI | La CI régénère `openapi.json` et échoue s'il diffère de la version commitée |
+| - [ ] ✋ Playwright | 1 parcours : connexion → ajout d'une candidature → visible dans la liste, lancé en CI |
 | - [ ] ✋ ADR | Relire et réécrire avec mes mots les ADR de `docs/adr/` ; en ajouter un si une décision change |
 
 ---
 
-## V3 — Ensuite, en postulant en parallèle
+## V3 — Après la V2, sans date (la recherche d'emploi passe avant)
 
-| Bloc | Contenu |
-|---|---|
-| - [ ] ✋ RAG | pgvector + embeddings : « offres similaires » (utile aussi pour la formation « AI Integration ») |
-| - [ ] Connexion GitHub | OAuth2 / OpenID Connect via Better Auth |
-| - [ ] ✋ Résumé | Résumé « mon profil face à cette offre » |
-| - [ ] Kanban | Vue kanban par statut |
-| - [ ] Chat | Poser des questions sur mes candidatures (s'appuie sur le RAG) |
-| - [ ] Agent simple | Claude avec des outils (ex. relancer les candidatures sans réponse) |
-| - [ ] ✋ Optimisation | Index SQL et `EXPLAIN ANALYZE` ; performance du front (Lighthouse) |
-| - [ ] 🤖 Parallèle | Deux fonctionnalités en même temps, une session Claude Code par `git worktree` |
-| - [ ] Contrat (si utile) | Types du front générés depuis `openapi.json` (`openapi-typescript`), MSW |
+Tout reste dans JobFlow : un seul projet, bien fini et cohérent.
+
+| Ordre | Bloc | Contenu |
+|---|---|---|
+| 1 | - [ ] ✋ Agent simple | Claude avec des outils (tool use) : « relance les candidatures sans réponse depuis 10 jours », « prépare un mail de relance » |
+| 2 | - [ ] ✋ RAG | pgvector + embeddings : « offres similaires », « compétences qui reviennent le plus dans mes offres » |
+| 3 | - [ ] Options | Résumé profil/offre, vue kanban, connexion GitHub (OAuth2), Dockerfile de l'API construit en CI, Dependabot + CodeQL, Husky, petit déploiement AWS, optimisation (index, `EXPLAIN ANALYZE`, Lighthouse), sessions parallèles (`git worktree`), revue IA automatique des PR |
+
+**Notions seulement, hors projet** (quelques heures chacune, pour savoir en parler en entretien) :
+- **Redux** : à quoi il sert, pourquoi TanStack Query l'a remplacé pour les données du serveur.
+- **Kubernetes** : pod, déploiement, service ; pourquoi Docker + CI suffisent pour JobFlow.
+- **NestJS** : ce qu'il ajoute à Express (modules, injection de dépendances) ; vu en formation.
 
 Reporté sans date : notes en Markdown, filtres, relances avancées.
 
@@ -194,10 +198,10 @@ Reporté sans date : notes en Markdown, filtres, relances avancées.
 
 ## Antisèche — CV (seulement ce qui est fait)
 
-> *TypeScript, React, Next.js, TanStack Query, Node.js/Express, REST, PostgreSQL/Prisma, Vitest, Supertest, Docker (basics), GitHub Actions (basics), AI-assisted development (Claude Code, test guardrails)*
+> *TypeScript, React, Next.js, Node.js/Express, REST, PostgreSQL/Prisma, Vitest (Jest-compatible), Testing Library, Supertest, Docker (basics), GitHub Actions (basics), AI-assisted development (Claude Code, test guardrails)*
 
-<span style="color:#e3893b">⚠️ « LLM API integration » seulement une fois l'extraction IA faite ; « OpenAPI » et « Playwright » seulement s'ils sont faits ; « RAG » seulement après la V3.</span>
+<span style="color:#e3893b">⚠️ « TanStack Query », « OpenAPI », « Playwright » et « LLM API integration » seulement une fois faits ; « RAG » et « AI agents » seulement après la V3.</span>
 
 <span style="color:#d29922">💡 Jira et Confluence : à mettre dans l'expérience professionnelle si je les ai utilisés en entreprise, pas dans ce projet.</span>
 
-<span style="color:#f85149">❌ Écartés (décision du 19/12, voir le journal) : Angular, Vue, Redux, NestJS, back-end Python/Java/.NET, MongoDB, GraphQL, gRPC, Kubernetes, microservices, Redis, AWS/Azure/GCP, LangChain/CrewAI, React Native.</span>
+<span style="color:#f85149">❌ Écartés du projet (décision du 19/12, voir le journal) : Angular, Vue, Redux, NestJS (après Express), back-end Python/Java/.NET, MongoDB, GraphQL, gRPC, Kubernetes, microservices, Redis, LangChain/CrewAI, React Native. AWS seulement en option.</span>

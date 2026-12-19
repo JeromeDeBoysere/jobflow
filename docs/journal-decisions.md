@@ -27,6 +27,8 @@
 | 2026-12-19 | Prisma : `prisma db pull` puis migrations Prisma comme seule source de vérité | Le schéma existe déjà en SQL écrit à la main |
 | 2026-12-19 | RAG en V3, pas en V2 | Une seule fonctionnalité IA solide (extraction) vaut mieux que trois fragiles |
 | 2026-12-19 | Écartés : Angular, Vue, Redux, NestJS, back Python/Java/.NET, MongoDB, GraphQL, gRPC, Kubernetes, microservices, Redis, cloud AWS/Azure/GCP, LangChain/CrewAI | Diluerait le projet ; une file d'attente éventuelle se fera dans PostgreSQL. Les bases de Java ou .NET pourront être revues après la V2 |
+| 2026-12-19 | Ajustement après 2e revue (3 avis experts sur 53 offres belges lues en entier, ChatGPT, Gemini) : V1 avec un plancher, avant l'entretien de formation ; V2 fin février avec OpenAPI ; V3 sans date, agent avant RAG | Les 5 avis : « ajuster ». React 20/22, TypeScript 19/22, Node 19/22 ; TanStack Query 0/22 et Playwright 0/22 (gardés, sans y investir en V1) ; bases vectorielles 0/14 dans les offres IA |
+| 2026-12-19 | Redux, Kubernetes et NestJS : notions seulement, hors projet ; Dependabot, CodeQL, Husky, Dockerfile en CI et AWS en option | Redux 3/17 offres front (surtout applications existantes) ; Kubernetes 8/22, surtout en poste senior ; mieux vaut peu de technos bien maîtrisées |
 
 Débat ChatGPT / Gemini / Claude du 3 décembre 2026 à l'origine de ces choix.
 Révision du 5 décembre 2026 : nouvel avis croisé ChatGPT / Gemini / Claude, avec recherche d'offres belges récentes.

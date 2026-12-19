@@ -1,7 +1,7 @@
 # JobFlow — projet d'apprentissage full stack
 
 ## Contexte
-- Jérôme, développeur front-end (10+ ans), apprend le **full stack JavaScript/TypeScript** (V1 = MVP le 10 janvier 2027, V2 vers mi-février).
+- Jérôme, développeur front-end (10+ ans), apprend le **full stack JavaScript/TypeScript** (V1 = MVP en janvier 2027 avant l'entretien de formation, objectif le 10 ; V2 fin février).
 - JobFlow : suivi de candidatures (kanban, relances, notes) avec extraction IA d'offres d'emploi.
 - **But premier : APPRENDRE.** Le code doit pouvoir être expliqué et réécrit par Jérôme en entretien.
 - **Acquis à réutiliser** : front-end ; SQL (requêtes, jointures) ; notions de Python et de POO. **À consolider** : création de tables, `GROUP BY`, modélisation, Git, API, tests.
@@ -17,7 +17,7 @@
 7. Français simple, réponses courtes et visuelles (tableaux).
 
 ## Stack (décidée le 2026-12-03, révisée le 2026-12-05 et le 2026-12-19)
-Next.js (App Router) + TypeScript + TanStack Query · Express + TypeScript + Zod · OpenAPI (zod-to-openapi + Swagger UI) · PostgreSQL + Prisma · Better Auth · Vitest + Supertest (API et front), MSW (si le temps) · Playwright · Docker Compose · GitHub Actions · Dependabot + CodeQL · Render · GitHub Issues + Projects · API Claude (extraction d'offres, V2) · pgvector (V3).
+Next.js (App Router) + TypeScript + TanStack Query (si le temps en V1) · Express + TypeScript + Zod · OpenAPI (zod-to-openapi + Swagger UI, V2) · PostgreSQL + Prisma · Better Auth · Vitest + Testing Library + Supertest, MSW (si le temps) · Playwright · Docker Compose · GitHub Actions · Render · GitHub Issues + Projects · API Claude (extraction d'offres en V2, agent en V3) · pgvector (V3). Options : Dependabot, CodeQL, Husky, AWS.
 
 ## Organisation
 - Monorepo pnpm : `apps/api` (Express, semaine 1) et `apps/web` (Next.js, V1 en janvier), créés par Jérôme.
