@@ -75,6 +75,7 @@
 | - [ ] ✋ Tests d'abord | Tests Supertest du CRUD à partir des critères d'acceptation (201, 400, 404) |
 | - [ ] ✋ REST | CRUD des candidatures : GET, POST, PATCH, DELETE |
 | - [ ] ✋ Architecture | Séparer routes / services / accès aux données |
+| - [ ] ✋ Tests unitaires | Vitest sur les services (règles métier, sans base ni HTTP) |
 | - [ ] Sécurité (30 min) | Dependabot et CodeQL activés sur le dépôt |
 
 <span style="color:#e3893b">⚠️ Une seule source de vérité pour le schéma : après `prisma db pull`, on ne modifie plus `docs/modele-donnees.sql` à la main, on passe par les migrations Prisma.</span>
@@ -106,6 +107,7 @@
 | - [ ] ✋ Formulaire | Ajouter une candidature (`useMutation`), gestion du chargement et des erreurs |
 | - [ ] ✋ Statut | Changer le statut d'une candidature (un select suffit) |
 | - [ ] 🤖 IA | Composants d'interface répétitifs (shadcn/ui), relus par moi |
+| - [ ] ✋ Tests front | 2 ou 3 tests de composants (Vitest + Testing Library) |
 | - [ ] Render | Mettre le front en ligne |
 | - [ ] README | Lien en ligne, GIF ou captures, architecture, installation, choix techniques, « Comment j'utilise l'IA » |
 | - [ ] Si le temps | 1 test Playwright (ajouter une candidature → visible dans la liste) ; page OpenAPI minimale (`zod-to-openapi` + Swagger UI sur `/docs`) |

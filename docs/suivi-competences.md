@@ -53,6 +53,8 @@ Détail des exercices : [`plan-apprentissage.md`](plan-apprentissage.md).
 
 **Tests**
 - [ ] Tests Supertest écrits avant le code (acceptance-first)
+- [ ] Tests unitaires Vitest des services
+- [ ] 2 ou 3 tests de composants (Vitest + Testing Library)
 - [ ] relecteur-tests : cas limites relus et ajoutés par moi
 
 **Sécurité**
