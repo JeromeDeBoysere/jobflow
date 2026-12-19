@@ -6,14 +6,15 @@
 
 | # | Fonctionnalité | Priorité |
 |---|---|---|
-| 1 | Inscription, connexion, déconnexion | MVP (semaine 3) |
-| 2 | Ajouter, modifier, supprimer une candidature | MVP (semaine 2) |
-| 3 | Kanban par statut : à envoyer, envoyée, entretien, offre, refus | MVP (semaine 4) |
-| 4 | Relances : date de relance, liste « à relancer » | MVP si le temps le permet |
-| 5 | IA : coller une offre → extraction structurée (titre, entreprise, compétences, lieu), validée par l'utilisateur | Bonus (4 – 10 janv.) |
+| 1 | Inscription, connexion, déconnexion | V2 |
+| 2 | Ajouter, modifier, supprimer une candidature, changer son statut | V1 (MVP, 10 janv.) |
+| 3 | Kanban par statut : à envoyer, envoyée, entretien, offre, refus | V3 (en V1 : liste + statut) |
+| 4 | Relances : date de relance, liste « à relancer » | Après la V2 |
+| 5 | IA : coller une offre → extraction structurée (titre, entreprise, compétences, lieu), validée par l'utilisateur | V2 |
 | 6 | Notes par candidature (texte, Markdown) | Après le MVP |
 | 7 | Filtres : statut, entreprise, date | Après le MVP |
-| 8 | IA : comparaison des compétences de l'offre avec mon profil | Après le MVP |
+| 8 | IA : résumé « mon profil face à cette offre » | V3 |
+| 9 | IA : recherche d'offres similaires (RAG, pgvector) | V3 |
 
 ## Exigences techniques
 
@@ -21,6 +22,7 @@
 - Chaque fonctionnalité a des **critères d'acceptation** dans son issue GitHub, traduits en tests avant le code.
 - CI verte obligatoire avant toute fusion.
 - Application en ligne (Render) dès la semaine 1.
+- V1 (MVP) : un seul utilisateur, sans connexion ; la connexion arrive en V2.
 
 ## Exemple de critères d'acceptation
 

@@ -32,91 +32,77 @@ Détail des exercices : [`plan-apprentissage.md`](plan-apprentissage.md).
 **IA**
 - [x] Vérifier que le hook bloque l'IA sur un fichier de test — 09/12/2026
 
-## Semaine 2 — 14 au 20 déc. — Base de données, CRUD, OpenAPI
+## V1 (MVP) — 28 déc. au 10 janv. — Base de données, CRUD, front React
 
 **SQL**
 - [x] 10 requêtes : JOIN, GROUP BY, HAVING, INSERT, UPDATE — 09/12/2026
 
 **Prisma**
-- [ ] schema.prisma
+- [ ] prisma db pull puis schema.prisma comme source de vérité
 - [ ] Migration (prisma migrate)
-- [ ] Données de test (seed)
+- [ ] Données de démo (seed)
 
 **API REST**
 - [ ] CRUD des candidatures (GET, POST, PATCH, DELETE)
 - [ ] Codes HTTP 200, 201, 400, 404, 500
+- [ ] Architecture routes / services / accès aux données
 - [ ] Middleware d'erreurs
 
 **Zod**
 - [ ] Validation des données reçues
 
-**OpenAPI**
-- [ ] Spec générée depuis Zod (zod-to-openapi)
-- [ ] Swagger UI sur /docs
-- [ ] CI : échoue si openapi.json n'est pas à jour
-
 **Tests**
 - [ ] Tests Supertest écrits avant le code (acceptance-first)
-
-**IA**
-- [ ] 2 sessions Claude Code en parallèle (git worktree), une PR chacune
 - [ ] relecteur-tests : cas limites relus et ajoutés par moi
 
-## Semaine 3 — 21 au 27 déc. (fêtes, allégée) — Authentification et début du front
-
-**Auth**
-- [ ] Better Auth : inscription, connexion, session cookie
-- [ ] Middleware d'autorisation (mes candidatures seulement)
-- [ ] Savoir expliquer : cookie HttpOnly, SameSite, CORS, hachage
-
-**Tests**
-- [ ] Tests 401, 403/404
-
-**Next.js**
-- [ ] Créer apps/web (App Router)
-- [ ] Page de connexion
-- [ ] Proxy rewrites /api → Express
-
-**CI/CD**
-- [ ] Front en ligne sur Render, connexion testée en production
-
-## Semaine 4 — 28 déc. au 3 janv. — Kanban, E2E, finitions
-
-**Playwright**
-- [ ] Parcours écrit d'abord : connexion → ajout → visible dans le kanban
-- [ ] Playwright dans la CI
+**Sécurité**
+- [ ] Dependabot et CodeQL activés
 
 **React / Next**
-- [ ] Page kanban par statut
-- [ ] Formulaires ajout / modification
-- [ ] Chargement et erreurs
+- [ ] Créer apps/web (App Router)
+- [ ] Proxy rewrites /api → Express
+- [ ] Liste des candidatures (fetch + useState, puis TanStack Query)
+- [ ] Formulaire d'ajout (useMutation), chargement et erreurs
+- [ ] Changement de statut
 
 **UI**
 - [ ] Tailwind + shadcn/ui
 
-**Tests front**
-- [ ] 2 ou 3 tests Vitest
-
-**Contrat (si le temps)**
-- [ ] Types générés depuis OpenAPI (openapi-typescript)
-- [ ] MSW : API simulée dans les tests du front
-
-**IA**
-- [ ] Revue Claude automatique des PR (/install-github-app)
-- [ ] README : section « Comment j'utilise l'IA » avec un exemple réel
+**CI/CD**
+- [ ] Front en ligne sur Render
 
 **Docs**
-- [ ] Réécrire les ADR avec mes mots
-- [ ] README : captures, architecture, installation
+- [ ] README : lien en ligne, GIF ou captures, architecture, installation, « Comment j'utilise l'IA »
+
+**Si le temps**
+- [ ] 1 test Playwright
+- [ ] OpenAPI : spec générée depuis Zod + Swagger UI sur /docs
 
 **Entretien**
 - [ ] Expliquer chaque partie à voix haute, sans IA
 - [ ] Recoder une route CRUD de mémoire en 30 min
+- [ ] Journal « ce que j'ai compris » tenu chaque semaine
 
-**CV (1er janvier)**
+**CV**
 - [ ] Ajouter seulement ce qui est coché ici
 
-## Bonus — 4 au 10 janv. — Fonctionnalité IA
+## V2 — 11 janv. à mi-févr. — Connexion, IA, tests E2E
+
+**Auth**
+- [ ] Better Auth : inscription, connexion, session cookie
+- [ ] Tables Better Auth conciliées avec users
+- [ ] Middleware d'autorisation (mes candidatures seulement)
+- [ ] Savoir expliquer : cookie HttpOnly, SameSite, CORS, JWT vs cookie, hachage
+- [ ] Connexion testée en production
+
+**Tests**
+- [ ] Tests 401, 403/404
+- [ ] Playwright : connexion → ajout → visible dans la liste
+- [ ] Playwright dans la CI
+
+**Sécurité**
+- [ ] docs/securite.md (OWASP top 10)
+- [ ] pnpm audit dans la CI
 
 **LLM**
 - [ ] Jeu d'évaluation : 5 à 10 vraies offres + résultat attendu
@@ -125,3 +111,21 @@ Détail des exercices : [`plan-apprentissage.md`](plan-apprentissage.md).
 - [ ] Validation Zod de la réponse
 - [ ] Écran de validation humaine
 - [ ] Tests avec LLM simulé (mock)
+- [ ] docs/ia-responsable.md (données personnelles, budget, injection de prompt)
+
+**Outils**
+- [ ] Husky + lint-staged
+- [ ] Revue Claude automatique des PR (/install-github-app)
+- [ ] Réécrire les ADR avec mes mots
+
+## V3 — ensuite
+
+- [ ] RAG : pgvector + embeddings, offres similaires
+- [ ] Connexion GitHub (OAuth2 / OpenID Connect)
+- [ ] Résumé profil / offre
+- [ ] Vue kanban
+- [ ] Chat sur mes candidatures
+- [ ] Agent simple avec outils
+- [ ] Optimisation : index, EXPLAIN ANALYZE, Lighthouse
+- [ ] 2 sessions Claude Code en parallèle (git worktree)
+- [ ] Types générés depuis OpenAPI, MSW

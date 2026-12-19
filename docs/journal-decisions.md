@@ -21,6 +21,12 @@
 | 2026-12-05 | Écartés pour ce projet : Kubernetes, FastAPI, NoSQL, React Native, NestJS, AWS/Azure | Avis croisé Claude / ChatGPT / Gemini : diluerait le MVP ; NestJS et MongoDB en formation (février)                                     |
 | 2026-12-08 | Husky + lint-staged (hook pre-commit) en semaine 2, pas avant                        | Rien à vérifier tant qu'il n'y a pas de code ; la CI couvre déjà l'essentiel. En semaine 2, il attrape les erreurs avant même le commit |
 | 2026-12-09 | ESLint + typescript-eslint, TypeScript 6.0                                           | typescript-eslint ne prend pas encore en charge TypeScript 7                                                                            |
+| 2026-12-19 | Nouveau découpage : V1 (MVP) le 10 janv. sans connexion, V2 mi-févr. (connexion, extraction IA, Playwright), V3 ensuite (RAG, OAuth GitHub, chat, agent) | Vacances du 14 au 27 déc. ; relecture du plan par 3 avis experts (recruteur IT, lead dev, formateur) : V2 initiale trop chargée |
+| 2026-12-19 | Stack inchangée (React/Next + Node/Express/TS + PostgreSQL) | Analyse d'environ 150 offres belges : React domine le front ; .NET et Java dominent le back, mais Node reste présent et cohérent avec la formation JS |
+| 2026-12-19 | Ajouts : TanStack Query (V1), Dependabot + CodeQL (V1), pnpm audit + page OWASP (V2), API Claude pour l'extraction d'offres (V2), pgvector (V3) | Exigences fréquentes des offres « full stack + IA » (ex. offre Devoteam du 19/12) |
+| 2026-12-19 | Prisma : `prisma db pull` puis migrations Prisma comme seule source de vérité | Le schéma existe déjà en SQL écrit à la main |
+| 2026-12-19 | RAG en V3, pas en V2 | Une seule fonctionnalité IA solide (extraction) vaut mieux que trois fragiles |
+| 2026-12-19 | Écartés : Angular, Vue, Redux, NestJS, back Python/Java/.NET, MongoDB, GraphQL, gRPC, Kubernetes, microservices, Redis, cloud AWS/Azure/GCP, LangChain/CrewAI | Diluerait le projet ; une file d'attente éventuelle se fera dans PostgreSQL. Les bases de Java ou .NET pourront être revues après la V2 |
 
 Débat ChatGPT / Gemini / Claude du 3 décembre 2026 à l'origine de ces choix.
 Révision du 5 décembre 2026 : nouvel avis croisé ChatGPT / Gemini / Claude, avec recherche d'offres belges récentes.
