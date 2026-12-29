@@ -1,6 +1,6 @@
--- PÉRIMÉ (29/12/2026) : la structure de la base vient maintenant des migrations Prisma.
--- Source de vérité : apps/api/prisma/schema.prisma et apps/api/prisma/migrations/.
--- Différence : les statuts sont un enum en anglais (to_apply, applied…), plus un CHECK en français.
+-- PÉRIMÉ (29/12/2026) : les données de test viennent maintenant du seed Prisma.
+-- Source de vérité : apps/api/prisma/seed.ts (lancé avec pnpm prisma db seed).
+-- Ce fichier utilise les anciens statuts en français : il échouerait sur la base actuelle.
 
 -- Données de test pour s'entraîner en SQL (semaine 2).
 -- À charger après docs/modele-donnees.sql. Les id sont fixés à la main pour rester lisibles.
