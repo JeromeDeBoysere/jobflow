@@ -1,3 +1,6 @@
+-- PÉRIMÉ (29/12/2026) : la structure de la base vient maintenant des migrations Prisma.
+-- Source de vérité : apps/api/prisma/schema.prisma et apps/api/prisma/migrations/.
+-- Différence : les statuts sont un enum en anglais (to_apply, applied…), plus un CHECK en français.
 CREATE TABLE users (
   id         UUID PRIMARY KEY DEFAULT gen_random_uuid(),
   email      TEXT NOT NULL UNIQUE,
