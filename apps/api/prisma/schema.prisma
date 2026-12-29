@@ -8,24 +8,53 @@ datasource db {
 }
 
 model User {
-    id          String @id @default(uuid()) @db.Uuid
-    email       String @unique
-    name        String?
-    created_at  DateTime @default(now()) @db.Timestamptz(6)
-    companies   Company[]
+  id           String        @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  email        String        @unique
+  name         String?
+  created_at   DateTime      @default(now()) @db.Timestamptz(6)
+  applications Application[]
+  companies    Company[]
 
-    @@map("users")
+  @@map("users")
 }
 
 model Company {
-    id          String @id @default(uuid()) @db.Uuid
-    user_id     String @db.Uuid
-    user        User @relation(fields: [user_id], references: [id], onDelete: Cascade)
-    name        String
-    website     String?
-    city        String?
-    created_at  DateTime @default(now()) @db.Timestamptz(6)
+  id           String        @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  user_id      String        @db.Uuid
+  name         String
+  website      String?
+  city         String?
+  created_at   DateTime      @default(now()) @db.Timestamptz(6)
+  applications Application[]
+  user         User          @relation(fields: [user_id], references: [id], onDelete: Cascade, onUpdate: NoAction)
 
-    @@map("companies")
-    
+  @@map("companies")
+}
+
+/// This table contains check constraints and requires additional setup for migrations. Visit https://pris.ly/d/check-constraints for more info.
+model Application {
+  id           String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  user_id      String    @db.Uuid
+  company_id   String    @db.Uuid
+  position     String
+  status       String    @default("envoyee")
+  job_url      String?
+  sent_at      DateTime? @db.Date
+  follow_up_at DateTime? @db.Date
+  created_at   DateTime  @default(now()) @db.Timestamptz(6)
+  company    Company   @relation(fields: [company_id], references: [id], onDelete: Cascade, onUpdate: NoAction)
+  user        User      @relation(fields: [user_id], references: [id], onDelete: Cascade, onUpdate: NoAction)
+  note        Note[]
+
+  @@map("applications")
+}
+
+model Note {
+  id             String      @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  application_id String      @db.Uuid
+  content        String
+  created_at     DateTime    @default(now()) @db.Timestamptz(6)
+  application   Application @relation(fields: [application_id], references: [id], onDelete: Cascade, onUpdate: NoAction)
+
+  @@map("notes")
 }
