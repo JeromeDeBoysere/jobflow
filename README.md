@@ -30,7 +30,7 @@ Application full stack de suivi de candidatures : kanban, relances, notes, et ex
 | Back-end | Contrat OpenAPI, documentation Swagger | ⬜ |
 | Back-end | Authentification (sessions, cookies), autorisations | ⬜ |
 | Données | PostgreSQL, SQL | ✅ déc. 2026 |
-| Données | Prisma (schéma, migrations) | ⬜ |
+| Données | Prisma (schéma, migrations) | ✅ déc. 2026 |
 | Tests | Vitest, Supertest (tests d'API), tests écrits avant le code | ⏳ |
 | Tests | Playwright (tests de bout en bout) | ⬜ |
 | DevOps | Docker, Docker Compose | ✅ déc. 2026 |
