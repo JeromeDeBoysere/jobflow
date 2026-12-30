@@ -73,7 +73,7 @@
 |---|---|
 | - [x] ✋ SQL | 10 requêtes à la main (JOIN, GROUP BY, HAVING, INSERT/UPDATE) → `docs/requetes.sql` (½ journée) |
 | - [ ] ✋ Hébergement de la base | Choisir où vit la base en ligne (Neon ou Render : vérifier les limites de l'offre gratuite) et l'inscrire au journal |
-| - [ ] ✋ Prisma | `prisma db pull` (Prisma lit la base existante), puis Prisma devient la seule source de vérité : migrations, script de données de démo (seed) |
+| - [x] ✋ Prisma | `prisma db pull` (Prisma lit la base existante), puis Prisma devient la seule source de vérité : migrations, script de données de démo (seed) |
 | - [ ] ✋ Tests d'abord | Tests Supertest du CRUD à partir des critères d'acceptation (201, 400, 404) |
 | - [ ] ✋ REST | CRUD des candidatures : GET, POST, PATCH, DELETE |
 | - [ ] ✋ Architecture | Séparer routes / services / accès aux données |
