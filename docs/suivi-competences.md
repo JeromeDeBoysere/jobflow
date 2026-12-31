@@ -38,9 +38,9 @@ Détail des exercices : [`plan-apprentissage.md`](plan-apprentissage.md).
 - [x] 10 requêtes : JOIN, GROUP BY, HAVING, INSERT, UPDATE — 09/12/2026
 
 **Prisma**
-- [ ] prisma db pull puis schema.prisma comme source de vérité
-- [ ] Migration (prisma migrate)
-- [ ] Données de démo (seed)
+- [x] prisma db pull puis schema.prisma comme source de vérité — 29/12/2026
+- [x] Migration (prisma migrate) — 29/12/2026
+- [x] Données de démo (seed) — 29/12/2026
 
 **API REST**
 - [ ] CRUD des candidatures (GET, POST, PATCH, DELETE)
